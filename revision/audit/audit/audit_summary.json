@@ -1,0 +1,32 @@
+{
+  "BRISC": {
+    "original_images": 5000,
+    "oversampled_images": 7294,
+    "partition_sizes": {
+      "train": 6199,
+      "validation": 1095
+    },
+    "shared_source_images": {
+      "train_vs_validation": 436
+    }
+  },
+  "Kaggle": {
+    "original_images": 4237,
+    "oversampled_images": 5535,
+    "partition_sizes": {
+      "train": 3874,
+      "validation": 554,
+      "test": 1107
+    },
+    "shared_source_images": {
+      "train_vs_validation": 159,
+      "train_vs_test": 299,
+      "validation_vs_test": 60
+    }
+  },
+  "exact_cross_partition_pairs": 6070,
+  "near_duplicate_candidates": 591,
+  "input_issues": 0,
+  "total_scanned_images": 15030,
+  "patient_independence_verified": false
+}

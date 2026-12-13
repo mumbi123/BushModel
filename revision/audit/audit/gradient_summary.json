@@ -1,0 +1,9 @@
+{
+  "samples": 12,
+  "shared_encoder_variables": 0,
+  "maximum_cls_to_seg_gradient": 0.0,
+  "maximum_seg_to_cls_gradient": 0.0,
+  "maximum_shared_gradient_variables": 0,
+  "mean_seg_to_seg_gradient": 8.251227418581644,
+  "mean_cls_to_cls_gradient": 102.2383451461792
+}

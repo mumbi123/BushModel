@@ -1,0 +1,13 @@
+image,label,seg_loss_to_seg_norm,cls_loss_to_seg_norm,seg_loss_to_cls_norm,cls_loss_to_cls_norm,cls_to_seg_connected_variables,seg_to_cls_connected_variables,shared_gradient_variables
+/data/yahyaisaac/mml/segmentation_task/train/images/brisc2025_train_00224_gl_ax_t1.jpg,0,8.286421775817871,0.0,0.0,116.03062438964844,0,0,0
+/data/yahyaisaac/mml/segmentation_task/train/images/brisc2025_train_00925_gl_sa_t1.jpg,0,8.376115798950195,0.0,0.0,116.34603881835938,0,0,0
+/data/yahyaisaac/mml/segmentation_task/train/images/brisc2025_train_00194_gl_ax_t1.jpg,0,8.251391410827637,0.0,0.0,116.40220642089844,0,0,0
+/data/yahyaisaac/mml/segmentation_task/train/images/brisc2025_train_01555_me_ax_t1.jpg,1,8.181785583496094,0.0,0.0,73.4203109741211,0,0,0
+/data/yahyaisaac/mml/segmentation_task/train/images/brisc2025_train_01759_me_co_t1.jpg,1,8.529518127441406,0.0,0.0,72.33787536621094,0,0,0
+/data/yahyaisaac/mml/segmentation_task/train/images/brisc2025_train_01979_me_co_t1.jpg,1,8.342212677001953,0.0,0.0,72.14569091796875,0,0,0
+/data/yahyaisaac/mml/segmentation_task/train/images/brisc2025_train_04348_pi_co_t1.jpg,2,8.331454277038574,0.0,0.0,54.743812561035156,0,0,0
+/data/yahyaisaac/mml/segmentation_task/train/images/brisc2025_train_03806_pi_ax_t1.jpg,2,8.362289428710938,0.0,0.0,55.0296516418457,0,0,0
+/data/yahyaisaac/mml/segmentation_task/train/images/brisc2025_train_03726_pi_ax_t1.jpg,2,8.408990859985352,0.0,0.0,56.46513366699219,0,0,0
+/data/yahyaisaac/mml/classification_task/train/no_tumor/brisc2025_train_02867_no_co_t1.jpg,3,7.960716724395752,0.0,0.0,164.5884246826172,0,0,0
+/data/yahyaisaac/mml/classification_task/train/no_tumor/brisc2025_train_03434_no_sa_t1.jpg,3,7.953897476196289,0.0,0.0,164.62124633789062,0,0,0
+/data/yahyaisaac/mml/classification_task/train/no_tumor/brisc2025_train_03360_no_sa_t1.jpg,3,8.029934883117676,0.0,0.0,164.7291259765625,0,0,0

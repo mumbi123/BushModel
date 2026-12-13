@@ -1,0 +1,592 @@
+image_a,image_b,hash_distance
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00060_gl_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00302_me_ax_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00349_gl_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/glioma/brisc2025_test_00073_gl_ax_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00380_gl_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/glioma/brisc2025_test_00081_gl_ax_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00931_gl_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/glioma/brisc2025_test_00184_gl_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00955_gl_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/glioma/brisc2025_test_00207_gl_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00979_gl_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/glioma/brisc2025_test_00217_gl_sa_t1.jpg,2
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_01079_gl_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/glioma/brisc2025_test_00226_gl_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_01130_gl_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/glioma/brisc2025_test_00248_gl_sa_t1.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01155_me_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00326_me_ax_t1.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01200_me_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00341_me_ax_t1.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01203_me_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00342_me_ax_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01302_me_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00271_me_ax_t1.jpg,0
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01250_me_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00305_me_ax_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01254_me_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00287_me_ax_t1.jpg,0
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01254_me_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00304_me_ax_t1.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01256_me_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00257_me_ax_t1.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01256_me_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00267_me_ax_t1.jpg,0
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01256_me_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00316_me_ax_t1.jpg,0
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01265_me_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00313_me_ax_t1.jpg,0
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01269_me_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00302_me_ax_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01279_me_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00272_me_ax_t1.jpg,0
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01279_me_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00304_me_ax_t1.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01288_me_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00299_me_ax_t1.jpg,0
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01291_me_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00276_me_ax_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01293_me_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00272_me_ax_t1.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01293_me_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00287_me_ax_t1.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01294_me_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00265_me_ax_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01303_me_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00261_me_ax_t1.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01313_me_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00257_me_ax_t1.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01313_me_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00267_me_ax_t1.jpg,0
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01349_me_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/no_tumor/brisc2025_test_00586_no_ax_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01384_me_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00314_me_ax_t1.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01385_me_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00322_me_ax_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01402_me_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00267_me_ax_t1.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01402_me_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00316_me_ax_t1.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01464_me_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00371_me_ax_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01465_me_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00376_me_ax_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01491_me_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00379_me_ax_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01542_me_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00372_me_ax_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01546_me_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00384_me_ax_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01551_me_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00385_me_ax_t1.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01658_me_co_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00417_me_co_t1.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01660_me_co_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00408_me_co_t1.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01664_me_co_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00402_me_co_t1.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01669_me_co_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00400_me_co_t1.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01868_me_co_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00439_me_co_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02004_me_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00486_me_sa_t1.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02009_me_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00481_me_sa_t1.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02288_me_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00500_me_sa_t1.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02289_me_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00500_me_sa_t1.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02315_me_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00508_me_sa_t1.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02323_me_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00510_me_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02371_me_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00502_me_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02371_me_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00526_me_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_03607_pi_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00705_pi_ax_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_03696_pi_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00734_pi_ax_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_03740_pi_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00748_pi_ax_t1.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_03746_pi_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00750_pi_ax_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_03748_pi_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00751_pi_ax_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_03804_pi_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00769_pi_ax_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_03805_pi_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00769_pi_ax_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_03806_pi_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00769_pi_ax_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_03845_pi_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00782_pi_ax_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_03847_pi_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00783_pi_ax_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_03884_pi_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00796_pi_ax_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_03945_pi_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00817_pi_ax_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_03957_pi_ax_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00821_pi_ax_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04325_pi_co_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00864_pi_co_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04411_pi_co_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00892_pi_co_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04416_pi_co_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00894_pi_co_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04739_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00916_pi_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04745_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00917_pi_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04746_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00918_pi_sa_t1.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04747_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00918_pi_sa_t1.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04748_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00918_pi_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04750_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00919_pi_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04765_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00921_pi_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04768_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00921_pi_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04773_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00924_pi_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04776_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00925_pi_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04780_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00927_pi_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04781_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00927_pi_sa_t1.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04782_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00927_pi_sa_t1.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04784_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00928_pi_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04807_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00936_pi_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04823_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00942_pi_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04835_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00946_pi_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04838_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00947_pi_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04839_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00947_pi_sa_t1.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04850_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00951_pi_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04854_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00952_pi_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04857_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00953_pi_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04878_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00960_pi_sa_t1.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04879_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00960_pi_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04880_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00960_pi_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04886_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00963_pi_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04887_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00963_pi_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04890_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00964_pi_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04892_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00965_pi_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04893_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00965_pi_sa_t1.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04902_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00968_pi_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04904_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00968_pi_sa_t1.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04904_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00969_pi_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04910_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00970_pi_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04916_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00973_pi_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04917_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00973_pi_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04936_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00980_pi_sa_t1.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04937_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00980_pi_sa_t1.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04938_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00980_pi_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04944_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00983_pi_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04946_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00983_pi_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04950_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00984_pi_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04955_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00984_pi_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04976_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00993_pi_sa_t1.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04977_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00993_pi_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04980_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00995_pi_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04990_pi_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00997_pi_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/no_tumor/brisc2025_train_03300_no_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/no_tumor/brisc2025_test_00683_no_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/no_tumor/brisc2025_train_03414_no_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/no_tumor/brisc2025_test_00698_no_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/no_tumor/brisc2025_train_03418_no_sa_t1.jpg,/data/yahyaisaac/mml/classification_task/test/no_tumor/brisc2025_test_00667_no_sa_t1.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00060_gl_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0270.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00092_gl_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_0179.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00093_gl_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_0178.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00116_gl_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_0216.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00126_gl_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_0235.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00126_gl_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_0236.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00130_gl_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_0224.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00130_gl_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_0236.jpg,2
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00131_gl_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_0224.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00131_gl_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_0235.jpg,2
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00157_gl_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_0195.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00254_gl_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/0/Tr-no_1090.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00254_gl_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/0/Tr-no_0342.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00272_gl_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_0559.jpg,2
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00321_gl_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_0416.jpg,2
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00341_gl_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_1148.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00342_gl_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_1147.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00362_gl_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_1289.jpg,2
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00363_gl_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_1288.jpg,2
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00654_gl_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_0712.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00655_gl_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_0711.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00673_gl_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_0732.jpg,2
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00674_gl_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_0731.jpg,2
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00784_gl_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_1164.jpg,2
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00785_gl_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_1163.jpg,2
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00839_gl_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_0689.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00840_gl_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_0688.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00857_gl_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_0882.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00858_gl_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_0881.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00858_gl_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_1000.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00885_gl_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_0917.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00886_gl_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_0916.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00896_gl_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_1001.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00904_gl_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_0939.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00906_gl_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_0937.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00906_gl_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_0940.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00907_gl_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_0939.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00915_gl_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_0950.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00916_gl_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_0949.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00916_gl_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_0951.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00917_gl_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_0950.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00929_gl_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_0967.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00930_gl_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_0966.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00932_gl_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_0970.jpg,2
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00933_gl_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_0969.jpg,2
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00958_gl_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_1248.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00958_gl_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_1050.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00961_gl_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_0882.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00979_gl_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_1019.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00992_gl_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_1032.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_00993_gl_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_1031.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_01006_gl_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_1045.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_01013_gl_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_1054.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_01020_gl_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_1061.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_01021_gl_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_1060.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_01021_gl_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_1062.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_01022_gl_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_1061.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_01022_gl_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_1063.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_01023_gl_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_1062.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_01059_gl_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_0881.jpg,2
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_01059_gl_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_0882.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_01059_gl_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_1000.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_01067_gl_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_1120.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_01067_gl_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_1049.jpg,4
+/data/yahyaisaac/mml/classification_task/train/glioma/brisc2025_train_01068_gl_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_1119.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01184_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0044.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01186_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0041.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01192_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0052.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01193_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0050.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01232_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0162.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01232_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0354.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01233_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0161.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01302_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0205.jpg,0
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01250_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0273.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01254_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0246.jpg,0
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01254_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0272.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01256_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0292.jpg,0
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01256_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0595.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01265_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0281.jpg,0
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01269_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0270.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01279_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0187.jpg,0
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01279_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0272.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01291_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0212.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01293_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0187.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01293_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0246.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01294_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0179.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01303_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0364.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01306_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0286.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01307_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0285.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01313_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0190.jpg,0
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01313_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0595.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01322_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0302.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01323_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0301.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01341_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0321.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01342_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0320.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01346_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0326.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01347_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0325.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01347_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0344.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01353_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0333.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01354_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0332.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01365_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0326.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01375_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0161.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01378_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0365.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01384_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0282.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01385_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0357.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01402_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0190.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01402_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0292.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01416_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0899.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01443_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0804.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01470_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_1162.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01471_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_1154.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01501_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0618.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01508_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0804.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01527_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_1297.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01530_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_1294.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01582_me_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0090.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01583_me_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0089.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01583_me_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0091.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01584_me_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0090.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01619_me_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0130.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01620_me_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0129.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01631_me_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0144.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01632_me_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0143.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01658_me_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0254.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01660_me_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0233.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01664_me_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0221.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01669_me_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0208.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01673_me_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0457.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01762_me_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0368.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01792_me_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0488.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01793_me_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0487.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01816_me_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0542.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_01817_me_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0541.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02004_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0234.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02009_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0222.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02025_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0498.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02026_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0497.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02036_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0510.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02037_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0509.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02037_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0511.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02038_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0510.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02038_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0513.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02039_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0511.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02041_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0517.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02043_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0515.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02062_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0562.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02063_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0561.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02074_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0574.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02075_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0573.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02106_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0624.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02106_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0626.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02107_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0623.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02107_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0627.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02108_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0626.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02109_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0623.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02109_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0625.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02110_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0624.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02115_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0634.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02124_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0642.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02125_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0641.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02125_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0643.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02126_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0642.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02127_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0656.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02131_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0650.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02132_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0650.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02133_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0648.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02133_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0649.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02176_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0605.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02214_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0733.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02215_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0732.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02223_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0742.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02224_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0741.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02267_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0787.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02268_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0786.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02278_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_1028.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02279_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_1027.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02291_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_1043.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02293_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_1041.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02298_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_1119.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02329_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_1084.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02330_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_1083.jpg,2
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02414_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_1176.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02415_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_1175.jpg,4
+/data/yahyaisaac/mml/classification_task/train/meningioma/brisc2025_train_02466_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_1233.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_03581_pi_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0501.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_03582_pi_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0499.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_03609_pi_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0557.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_03610_pi_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0556.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_03664_pi_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_1268.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_03700_pi_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0660.jpg,0
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_03701_pi_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0659.jpg,0
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_03716_pi_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0704.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_03717_pi_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0703.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_03748_pi_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0740.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_03749_pi_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0739.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_03797_pi_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0942.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_03842_pi_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0999.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_03843_pi_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1000.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_03844_pi_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0999.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_03891_pi_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1049.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_03893_pi_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1047.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_03974_pi_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-piTr_0007.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_03975_pi_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-piTr_0006.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_03996_pi_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0163.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_03998_pi_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0161.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04003_pi_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0759.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04013_pi_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0262.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04058_pi_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0309.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04058_pi_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0310.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04059_pi_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0308.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04060_pi_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0308.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04063_pi_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0315.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04065_pi_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0313.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04187_pi_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0588.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04188_pi_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0580.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04234_pi_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0753.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04239_pi_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0253.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04244_pi_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0765.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04247_pi_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0767.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04293_pi_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0817.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04455_pi_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1280.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04456_pi_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1279.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04481_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0020.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04482_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0019.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04490_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0039.jpg,0
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04491_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0035.jpg,0
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04499_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0057.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04501_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0054.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04502_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0053.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04502_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0055.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04502_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0057.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04503_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0054.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04503_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0057.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04504_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0051.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04504_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0054.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04504_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0055.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04517_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0072.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04518_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0071.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04522_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0077.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04523_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0076.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04523_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0079.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04524_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0077.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04525_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0079.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04531_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0087.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04540_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0097.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04541_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0096.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04542_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0099.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04543_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0098.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04545_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0103.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04545_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0104.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04545_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0130.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04546_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0102.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04547_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0102.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04551_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0109.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04552_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0108.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04558_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0118.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04559_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0117.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04560_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0115.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04561_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0121.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04562_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0120.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04564_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0125.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04565_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0124.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04566_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0120.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04566_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0121.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04570_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0102.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04571_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0132.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04571_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0133.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04572_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0131.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04572_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0133.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04573_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0131.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04573_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0132.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04577_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0140.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04579_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0138.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04583_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0153.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04597_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0171.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04598_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0170.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04601_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0175.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04602_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0174.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04605_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0180.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04606_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0179.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04631_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0208.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04631_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0209.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04632_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0209.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04633_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0208.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04633_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0210.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04634_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0209.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04634_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0212.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04635_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0210.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04650_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0230.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04651_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0229.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04653_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0231.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04663_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0247.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04663_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0248.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04664_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0247.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04664_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0248.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04666_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0243.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04666_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0244.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04666_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0248.jpg,0
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04667_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0243.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04667_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0244.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04667_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0247.jpg,0
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04671_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0338.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04672_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0337.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04672_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0640.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04684_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0352.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04685_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0351.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04685_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0354.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04686_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0354.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04687_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0352.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04687_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0353.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04689_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0359.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04690_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0359.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04691_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0357.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04691_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0358.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04694_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0363.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04695_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0362.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04708_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0379.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04709_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0377.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04711_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0382.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04712_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0381.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04726_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0398.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04727_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0397.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04729_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0405.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04733_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0401.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04739_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0525.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04740_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0524.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04752_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0540.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04753_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0539.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04754_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0106.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04756_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0338.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04768_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0830.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04769_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0829.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04780_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0844.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04780_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0845.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04781_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0845.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04782_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0844.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04783_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0847.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04796_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0861.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04797_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0860.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04835_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0909.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04836_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0908.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04845_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0981.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04846_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0980.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04847_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0983.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04848_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0982.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04878_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1315.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04878_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1316.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04879_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1314.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04879_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1316.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04880_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1314.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04880_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1315.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04891_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1330.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04892_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1329.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04892_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1331.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04893_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1330.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04897_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1334.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04911_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1352.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04912_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1351.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04914_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1359.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04918_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1354.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04944_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1389.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04945_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1390.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04946_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1389.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04947_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1392.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04948_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1391.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04950_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1398.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04953_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1395.jpg,2
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04953_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1399.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04954_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1398.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04955_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1395.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04966_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1413.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04967_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1412.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04967_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1414.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04968_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1413.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04969_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1413.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04969_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1414.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04976_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1425.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04977_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1423.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04977_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1426.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04978_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1425.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04979_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1425.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04986_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1435.jpg,4
+/data/yahyaisaac/mml/classification_task/train/pituitary/brisc2025_train_04987_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1434.jpg,4
+/data/yahyaisaac/mml/classification_task/train/no_tumor/brisc2025_train_02710_no_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_0414.jpg,4
+/data/yahyaisaac/mml/classification_task/train/no_tumor/brisc2025_train_03466_no_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/0/Tr-no_0296.jpg,0
+/data/yahyaisaac/mml/classification_task/train/no_tumor/brisc2025_train_03491_no_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/0/Tr-no_0127.jpg,4
+/data/yahyaisaac/mml/classification_task/train/no_tumor/brisc2025_train_03479_no_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/0/Tr-no_0134.jpg,0
+/data/yahyaisaac/mml/classification_task/train/no_tumor/brisc2025_train_03498_no_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/0/Tr-no_0371.jpg,0
+/data/yahyaisaac/mml/classification_task/train/no_tumor/brisc2025_train_03500_no_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/0/Tr-no_0115.jpg,4
+/data/yahyaisaac/mml/classification_task/test/glioma/brisc2025_test_00072_gl_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_1154.jpg,4
+/data/yahyaisaac/mml/classification_task/test/glioma/brisc2025_test_00073_gl_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_1156.jpg,4
+/data/yahyaisaac/mml/classification_task/test/glioma/brisc2025_test_00081_gl_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_1306.jpg,4
+/data/yahyaisaac/mml/classification_task/test/glioma/brisc2025_test_00184_gl_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_0968.jpg,4
+/data/yahyaisaac/mml/classification_task/test/glioma/brisc2025_test_00226_gl_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_1206.jpg,4
+/data/yahyaisaac/mml/classification_task/test/glioma/brisc2025_test_00248_gl_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/1/Tr-gl_1258.jpg,2
+/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00257_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0190.jpg,2
+/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00257_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0292.jpg,2
+/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00261_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0282.jpg,2
+/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00265_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0273.jpg,4
+/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00267_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0190.jpg,0
+/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00267_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0292.jpg,0
+/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00267_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0595.jpg,2
+/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00271_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0281.jpg,0
+/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00272_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0246.jpg,0
+/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00272_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0272.jpg,2
+/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00276_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0270.jpg,4
+/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00287_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0187.jpg,0
+/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00287_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0272.jpg,2
+/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00299_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0267.jpg,0
+/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00302_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0212.jpg,4
+/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00304_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0187.jpg,2
+/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00304_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0246.jpg,2
+/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00305_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0179.jpg,4
+/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00313_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0205.jpg,0
+/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00314_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0364.jpg,2
+/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00316_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0190.jpg,0
+/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00316_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0595.jpg,2
+/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00322_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0365.jpg,4
+/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00326_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-meTr_0008.jpg,2
+/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00341_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0059.jpg,2
+/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00342_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0063.jpg,4
+/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00376_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_1112.jpg,4
+/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00384_me_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_1313.jpg,4
+/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00400_me_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0254.jpg,2
+/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00402_me_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0233.jpg,2
+/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00408_me_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0221.jpg,2
+/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00417_me_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0208.jpg,2
+/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00439_me_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0873.jpg,4
+/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00481_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0234.jpg,2
+/data/yahyaisaac/mml/classification_task/test/meningioma/brisc2025_test_00486_me_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0222.jpg,2
+/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00705_pi_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0553.jpg,4
+/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00734_pi_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0654.jpg,4
+/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00750_pi_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0737.jpg,4
+/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00751_pi_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0739.jpg,4
+/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00796_pi_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1040.jpg,4
+/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00817_pi_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1106.jpg,4
+/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00821_pi_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1119.jpg,4
+/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00892_pi_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1234.jpg,4
+/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00894_pi_co_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1239.jpg,4
+/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00916_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0524.jpg,4
+/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00917_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0531.jpg,4
+/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00919_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0537.jpg,4
+/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00921_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0826.jpg,4
+/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00921_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0829.jpg,4
+/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00924_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0835.jpg,4
+/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00925_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0838.jpg,4
+/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00927_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0844.jpg,2
+/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00927_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0845.jpg,2
+/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00928_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0847.jpg,4
+/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00942_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0894.jpg,4
+/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00946_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_0908.jpg,4
+/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00953_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1291.jpg,4
+/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00960_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1314.jpg,2
+/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00960_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1315.jpg,4
+/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00960_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1316.jpg,4
+/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00963_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1323.jpg,4
+/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00963_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1324.jpg,4
+/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00964_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1328.jpg,4
+/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00965_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1330.jpg,4
+/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00965_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1331.jpg,2
+/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00968_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1341.jpg,4
+/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00968_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1343.jpg,2
+/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00969_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1343.jpg,4
+/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00973_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1357.jpg,4
+/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00973_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1358.jpg,4
+/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00983_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1390.jpg,4
+/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00984_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1395.jpg,4
+/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00993_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1423.jpg,2
+/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00993_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1425.jpg,4
+/data/yahyaisaac/mml/classification_task/test/pituitary/brisc2025_test_00997_pi_sa_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/3/Tr-pi_1439.jpg,4
+/data/yahyaisaac/mml/classification_task/test/no_tumor/brisc2025_test_00586_no_ax_t1.jpg,/data/yahyaisaac/mml/Brain Tumor Segmentation Dataset/image/2/Tr-me_0328.jpg,4

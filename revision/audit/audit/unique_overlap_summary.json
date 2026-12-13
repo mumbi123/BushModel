@@ -1,0 +1,12 @@
+{
+  "BRISC_unique_train": 4962,
+  "BRISC_unique_test": 992,
+  "Kaggle_unique_images": 4032,
+  "BRISC_train_test_overlap": 98,
+  "BRISC_train_Kaggle_overlap": 2653,
+  "BRISC_test_Kaggle_overlap": 105,
+  "Kaggle_BRISC_total_overlap": 2663,
+  "Kaggle_unique_outside_BRISC": 1369,
+  "BRISC_test_unique_outside_train": 894,
+  "label_conflict_groups": 0
+}
