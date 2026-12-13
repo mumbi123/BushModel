@@ -1,0 +1,7 @@
+nohup: ignoring input
+Tue Dec  1 19:22:46 CST 2026: Shared-encoder experiment queued
+Tue Dec  1 19:22:56 CST 2026: GPU 0 available
+Tue Dec  1 19:22:56 CST 2026: Starting smoke test
+Tue Dec  1 19:28:22 CST 2026: Smoke test passed
+Tue Dec  1 19:28:22 CST 2026: Starting full training
+Wed Dec  2 07:27:19 CST 2026: Shared training completed

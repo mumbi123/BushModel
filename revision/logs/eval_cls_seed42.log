@@ -1,0 +1,90 @@
+2026-12-02 20:18:51.978590: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:479] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-02 20:18:52.003240: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:10575] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-02 20:18:52.003280: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1442] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-02 20:18:54.213440: E external/local_xla/xla/stream_executor/cuda/cuda_driver.cc:282] failed call to cuInit: CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected
+SEG bn:(None, 16, 16, 1792)
+cls 100 / 992
+cls 200 / 992
+cls 300 / 992
+cls 400 / 992
+cls 500 / 992
+cls 600 / 992
+cls 700 / 992
+cls 800 / 992
+cls 900 / 992
+cls 992 / 992
+{
+  "run": "cls_seed42",
+  "split": "test",
+  "n": 992,
+  "checkpoint": "task_specific_best",
+  "threshold": 0.5,
+  "limited": false,
+  "accuracy": 0.9868951612903226,
+  "classification_report": {
+    "0": {
+      "precision": 1.0,
+      "recall": 0.9960474308300395,
+      "f1-score": 0.998019801980198,
+      "support": 253.0
+    },
+    "1": {
+      "precision": 0.9864406779661017,
+      "recall": 0.97,
+      "f1-score": 0.9781512605042016,
+      "support": 300.0
+    },
+    "2": {
+      "precision": 0.9933554817275747,
+      "recall": 0.9966666666666667,
+      "f1-score": 0.995008319467554,
+      "support": 300.0
+    },
+    "3": {
+      "precision": 0.9513888888888888,
+      "recall": 0.9856115107913669,
+      "f1-score": 0.9681978798586571,
+      "support": 139.0
+    },
+    "accuracy": 0.9868951612903226,
+    "macro avg": {
+      "precision": 0.9827962621456413,
+      "recall": 0.9870814020720183,
+      "f1-score": 0.9848443154526527,
+      "support": 992.0
+    },
+    "weighted avg": {
+      "precision": 0.9870785317173977,
+      "recall": 0.9868951612903226,
+      "f1-score": 0.9869217632992642,
+      "support": 992.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      252,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      291,
+      2,
+      7
+    ],
+    [
+      0,
+      1,
+      299,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      137
+    ]
+  ]
+}
+Saved: /data/yahyaisaac/mml/revision/evaluation/test/cls_seed42_best

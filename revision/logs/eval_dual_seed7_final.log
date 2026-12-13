@@ -1,0 +1,96 @@
+2026-12-03 20:07:35.770264: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:479] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-03 20:07:35.794682: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:10575] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-03 20:07:35.794722: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1442] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-03 20:07:38.072148: E external/local_xla/xla/stream_executor/cuda/cuda_driver.cc:282] failed call to cuInit: CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected
+SEG bn:(None, 16, 16, 1792)
+both 100 / 992
+both 200 / 992
+both 300 / 992
+both 400 / 992
+both 500 / 992
+both 600 / 992
+both 700 / 992
+both 800 / 992
+both 900 / 992
+both 992 / 992
+{
+  "run": "dual_seed7",
+  "split": "test",
+  "n": 992,
+  "checkpoint": "final",
+  "threshold": 0.5,
+  "limited": false,
+  "tumor_positive_masks": 853,
+  "dice": 0.8669314087739932,
+  "iou": 0.8010692472235689,
+  "no_tumor_n": 139,
+  "no_tumor_any_false_positive": 0.0,
+  "empty_tumor_masks": 0,
+  "accuracy": 0.9758064516129032,
+  "classification_report": {
+    "0": {
+      "precision": 1.0,
+      "recall": 0.9881422924901185,
+      "f1-score": 0.9940357852882703,
+      "support": 253.0
+    },
+    "1": {
+      "precision": 0.9758620689655172,
+      "recall": 0.9433333333333334,
+      "f1-score": 0.9593220338983052,
+      "support": 300.0
+    },
+    "2": {
+      "precision": 0.9932885906040269,
+      "recall": 0.9866666666666667,
+      "f1-score": 0.9899665551839465,
+      "support": 300.0
+    },
+    "3": {
+      "precision": 0.9025974025974026,
+      "recall": 1.0,
+      "f1-score": 0.9488054607508533,
+      "support": 139.0
+    },
+    "accuracy": 0.9758064516129032,
+    "macro avg": {
+      "precision": 0.9679370155417366,
+      "recall": 0.9795355731225297,
+      "f1-score": 0.9730324587803437,
+      "support": 992.0
+    },
+    "weighted avg": {
+      "precision": 0.9770224161611917,
+      "recall": 0.9758064516129032,
+      "f1-score": 0.9759693442005811,
+      "support": 992.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      250,
+      3,
+      0,
+      0
+    ],
+    [
+      0,
+      283,
+      2,
+      15
+    ],
+    [
+      0,
+      4,
+      296,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      139
+    ]
+  ]
+}
+Saved: /data/yahyaisaac/mml/revision/evaluation/test/dual_seed7_final

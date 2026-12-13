@@ -1,0 +1,43 @@
+Verifying near-duplicate candidates...
+Processed 50/591
+Processed 100/591
+Processed 150/591
+Processed 200/591
+Processed 250/591
+Processed 300/591
+Processed 350/591
+Processed 400/591
+Processed 450/591
+Processed 500/591
+Processed 550/591
+
+=== NEAR-DUPLICATE SUMMARY ===
+status
+not_high_similarity    523
+manual_review           52
+high_similarity         16
+
+=== TOP 20 MOST SIMILAR PAIRS ===
+ hash_distance     ssim  correlation      mae          status
+             0 0.997364     0.999816 0.003616 high_similarity
+             0 0.997364     0.999816 0.003616 high_similarity
+             0 0.994716     0.999675 0.006738 high_similarity
+             0 0.994716     0.999675 0.006738 high_similarity
+             0 0.989978     0.999776 0.002409 high_similarity
+             0 0.989978     0.999776 0.002409 high_similarity
+             0 0.989978     0.999776 0.002409 high_similarity
+             0 0.989978     0.999776 0.002409 high_similarity
+             0 0.989978     0.999776 0.002409 high_similarity
+             0 0.989978     0.999776 0.002409 high_similarity
+             2 0.985119     0.999723 0.004468 high_similarity
+             2 0.985119     0.999723 0.004468 high_similarity
+             2 0.985119     0.999723 0.004468 high_similarity
+             2 0.985119     0.999723 0.004468 high_similarity
+             2 0.984183     0.999571 0.005600 high_similarity
+             2 0.984183     0.999571 0.005600 high_similarity
+             0 0.971812     0.998920 0.006238   manual_review
+             0 0.971812     0.998920 0.006238   manual_review
+             2 0.971741     0.995956 0.011158   manual_review
+             2 0.971741     0.995956 0.011158   manual_review
+
+Saved verified_near_duplicates.csv

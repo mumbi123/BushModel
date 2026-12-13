@@ -1,0 +1,96 @@
+2026-12-03 20:47:02.424999: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:479] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-03 20:47:02.449368: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:10575] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-03 20:47:02.449406: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1442] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-03 20:47:04.694676: E external/local_xla/xla/stream_executor/cuda/cuda_driver.cc:282] failed call to cuInit: CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected
+SEG bn:(None, 16, 16, 1792)
+both 100 / 992
+both 200 / 992
+both 300 / 992
+both 400 / 992
+both 500 / 992
+both 600 / 992
+both 700 / 992
+both 800 / 992
+both 900 / 992
+both 992 / 992
+{
+  "run": "dual_seed42_no_progressive_bs4-4-4",
+  "split": "test",
+  "n": 992,
+  "checkpoint": "final",
+  "threshold": 0.5,
+  "limited": false,
+  "tumor_positive_masks": 853,
+  "dice": 0.8634013766830265,
+  "iou": 0.799990773693891,
+  "no_tumor_n": 139,
+  "no_tumor_any_false_positive": 0.0,
+  "empty_tumor_masks": 0,
+  "accuracy": 0.9526209677419355,
+  "classification_report": {
+    "0": {
+      "precision": 0.939622641509434,
+      "recall": 0.9841897233201581,
+      "f1-score": 0.9613899613899612,
+      "support": 253.0
+    },
+    "1": {
+      "precision": 0.9891696750902527,
+      "recall": 0.9133333333333333,
+      "f1-score": 0.949740034662045,
+      "support": 300.0
+    },
+    "2": {
+      "precision": 0.9739413680781759,
+      "recall": 0.9966666666666667,
+      "f1-score": 0.985172981878089,
+      "support": 300.0
+    },
+    "3": {
+      "precision": 0.8601398601398601,
+      "recall": 0.8848920863309353,
+      "f1-score": 0.8723404255319149,
+      "support": 139.0
+    },
+    "accuracy": 0.9526209677419355,
+    "macro avg": {
+      "precision": 0.9407183862044306,
+      "recall": 0.9447704524127734,
+      "f1-score": 0.9421608508655026,
+      "support": 992.0
+    },
+    "weighted avg": {
+      "precision": 0.9538480663425968,
+      "recall": 0.9526209677419355,
+      "f1-score": 0.9525815366357224,
+      "support": 992.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      249,
+      2,
+      2,
+      0
+    ],
+    [
+      1,
+      274,
+      5,
+      20
+    ],
+    [
+      0,
+      1,
+      299,
+      0
+    ],
+    [
+      15,
+      0,
+      1,
+      123
+    ]
+  ]
+}
+Saved: /data/yahyaisaac/mml/revision/evaluation/test/dual_seed42_no_progressive_bs4-4-4_final

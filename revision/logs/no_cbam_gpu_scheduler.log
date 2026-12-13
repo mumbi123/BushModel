@@ -1,0 +1,24 @@
+nohup: ignoring input
+Wed Dec  2 20:42:24 CST 2026: No-CBAM-encoder experiment queued
+Wed Dec  2 20:42:24 CST 2026: Both GPUs occupied. Retrying in 60 seconds.
+Wed Dec  2 20:43:24 CST 2026: Both GPUs occupied. Retrying in 60 seconds.
+Wed Dec  2 20:44:24 CST 2026: Both GPUs occupied. Retrying in 60 seconds.
+Wed Dec  2 20:45:24 CST 2026: Both GPUs occupied. Retrying in 60 seconds.
+Wed Dec  2 20:46:24 CST 2026: Both GPUs occupied. Retrying in 60 seconds.
+Wed Dec  2 20:47:24 CST 2026: Both GPUs occupied. Retrying in 60 seconds.
+Wed Dec  2 20:48:24 CST 2026: Both GPUs occupied. Retrying in 60 seconds.
+Wed Dec  2 20:49:24 CST 2026: Both GPUs occupied. Retrying in 60 seconds.
+Wed Dec  2 20:50:24 CST 2026: Both GPUs occupied. Retrying in 60 seconds.
+Wed Dec  2 20:51:24 CST 2026: Both GPUs occupied. Retrying in 60 seconds.
+Wed Dec  2 20:52:24 CST 2026: Both GPUs occupied. Retrying in 60 seconds.
+Wed Dec  2 20:53:25 CST 2026: Both GPUs occupied. Retrying in 60 seconds.
+Wed Dec  2 20:54:25 CST 2026: Both GPUs occupied. Retrying in 60 seconds.
+Wed Dec  2 20:55:25 CST 2026: Both GPUs occupied. Retrying in 60 seconds.
+Wed Dec  2 20:56:25 CST 2026: Both GPUs occupied. Retrying in 60 seconds.
+Wed Dec  2 20:57:25 CST 2026: Both GPUs occupied. Retrying in 60 seconds.
+Wed Dec  2 20:58:25 CST 2026: Both GPUs occupied. Retrying in 60 seconds.
+Wed Dec  2 20:59:35 CST 2026: GPU 0 available
+Wed Dec  2 20:59:35 CST 2026: Starting smoke test
+Wed Dec  2 21:10:09 CST 2026: Smoke test passed
+Wed Dec  2 21:10:09 CST 2026: Starting full training
+Thu Dec  3 13:59:44 CST 2026: No-CBAM training completed

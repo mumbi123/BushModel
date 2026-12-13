@@ -1,0 +1,873 @@
+nohup: ignoring input
+Wed Dec  2 19:33:21 CST 2026: Evaluating dual_seed42
+2026-12-02 19:33:22.075709: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:479] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-02 19:33:22.099896: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:10575] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-02 19:33:22.099939: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1442] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-02 19:33:24.357189: E external/local_xla/xla/stream_executor/cuda/cuda_driver.cc:282] failed call to cuInit: CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected
+SEG bn:(None, 16, 16, 1792)
+seg 100 / 992
+seg 200 / 992
+seg 300 / 992
+seg 400 / 992
+seg 500 / 992
+seg 600 / 992
+seg 700 / 992
+seg 800 / 992
+seg 900 / 992
+seg 992 / 992
+cls 100 / 992
+cls 200 / 992
+cls 300 / 992
+cls 400 / 992
+cls 500 / 992
+cls 600 / 992
+cls 700 / 992
+cls 800 / 992
+cls 900 / 992
+cls 992 / 992
+{
+  "run": "dual_seed42",
+  "split": "test",
+  "n": 992,
+  "checkpoint": "task_specific_best",
+  "threshold": 0.5,
+  "limited": false,
+  "tumor_positive_masks": 853,
+  "dice": 0.8654729816176805,
+  "iou": 0.7994697331981638,
+  "no_tumor_n": 139,
+  "no_tumor_any_false_positive": 0.0,
+  "empty_tumor_masks": 0,
+  "accuracy": 0.9758064516129032,
+  "classification_report": {
+    "0": {
+      "precision": 0.9920634920634921,
+      "recall": 0.9881422924901185,
+      "f1-score": 0.9900990099009901,
+      "support": 253.0
+    },
+    "1": {
+      "precision": 0.9825783972125436,
+      "recall": 0.94,
+      "f1-score": 0.9608177172061328,
+      "support": 300.0
+    },
+    "2": {
+      "precision": 0.9966555183946488,
+      "recall": 0.9933333333333333,
+      "f1-score": 0.9949916527545909,
+      "support": 300.0
+    },
+    "3": {
+      "precision": 0.8961038961038961,
+      "recall": 0.9928057553956835,
+      "f1-score": 0.9419795221843004,
+      "support": 139.0
+    },
+    "accuracy": 0.9758064516129032,
+    "macro avg": {
+      "precision": 0.9668503259436452,
+      "recall": 0.9785703453047838,
+      "f1-score": 0.9719719755115035,
+      "support": 992.0
+    },
+    "weighted avg": {
+      "precision": 0.9771377819885714,
+      "recall": 0.9758064516129032,
+      "f1-score": 0.9759808609645013,
+      "support": 992.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      250,
+      3,
+      0,
+      0
+    ],
+    [
+      1,
+      282,
+      1,
+      16
+    ],
+    [
+      0,
+      2,
+      298,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      138
+    ]
+  ]
+}
+Saved: /data/yahyaisaac/mml/revision/evaluation/test/dual_seed42_best
+Wed Dec  2 19:46:12 CST 2026: Completed dual_seed42
+Wed Dec  2 19:46:12 CST 2026: Evaluating dual_seed7
+2026-12-02 19:46:13.212377: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:479] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-02 19:46:13.236911: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:10575] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-02 19:46:13.236951: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1442] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-02 19:46:15.457887: E external/local_xla/xla/stream_executor/cuda/cuda_driver.cc:282] failed call to cuInit: CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected
+SEG bn:(None, 16, 16, 1792)
+seg 100 / 992
+seg 200 / 992
+seg 300 / 992
+seg 400 / 992
+seg 500 / 992
+seg 600 / 992
+seg 700 / 992
+seg 800 / 992
+seg 900 / 992
+seg 992 / 992
+cls 100 / 992
+cls 200 / 992
+cls 300 / 992
+cls 400 / 992
+cls 500 / 992
+cls 600 / 992
+cls 700 / 992
+cls 800 / 992
+cls 900 / 992
+cls 992 / 992
+{
+  "run": "dual_seed7",
+  "split": "test",
+  "n": 992,
+  "checkpoint": "task_specific_best",
+  "threshold": 0.5,
+  "limited": false,
+  "tumor_positive_masks": 853,
+  "dice": 0.8697139341845047,
+  "iou": 0.8035773298234807,
+  "no_tumor_n": 139,
+  "no_tumor_any_false_positive": 0.0,
+  "empty_tumor_masks": 0,
+  "accuracy": 0.9768145161290323,
+  "classification_report": {
+    "0": {
+      "precision": 1.0,
+      "recall": 0.9920948616600791,
+      "f1-score": 0.996031746031746,
+      "support": 253.0
+    },
+    "1": {
+      "precision": 0.9792387543252595,
+      "recall": 0.9433333333333334,
+      "f1-score": 0.9609507640067911,
+      "support": 300.0
+    },
+    "2": {
+      "precision": 0.9932885906040269,
+      "recall": 0.9866666666666667,
+      "f1-score": 0.9899665551839465,
+      "support": 300.0
+    },
+    "3": {
+      "precision": 0.9025974025974026,
+      "recall": 1.0,
+      "f1-score": 0.9488054607508533,
+      "support": 139.0
+    },
+    "accuracy": 0.9768145161290323,
+    "macro avg": {
+      "precision": 0.9687811868816723,
+      "recall": 0.9805237154150198,
+      "f1-score": 0.9739386314933342,
+      "support": 992.0
+    },
+    "weighted avg": {
+      "precision": 0.9780435911691784,
+      "recall": 0.9768145161290323,
+      "f1-score": 0.9769709541810702,
+      "support": 992.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      251,
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      283,
+      2,
+      15
+    ],
+    [
+      0,
+      4,
+      296,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      139
+    ]
+  ]
+}
+Saved: /data/yahyaisaac/mml/revision/evaluation/test/dual_seed7_best
+Wed Dec  2 19:58:47 CST 2026: Completed dual_seed7
+Wed Dec  2 19:58:47 CST 2026: Evaluating dual_seed5
+2026-12-02 19:58:48.269923: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:479] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-02 19:58:48.293592: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:10575] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-02 19:58:48.293631: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1442] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-02 19:58:50.524456: E external/local_xla/xla/stream_executor/cuda/cuda_driver.cc:282] failed call to cuInit: CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected
+SEG bn:(None, 16, 16, 1792)
+seg 100 / 992
+seg 200 / 992
+seg 300 / 992
+seg 400 / 992
+seg 500 / 992
+seg 600 / 992
+seg 700 / 992
+seg 800 / 992
+seg 900 / 992
+seg 992 / 992
+cls 100 / 992
+cls 200 / 992
+cls 300 / 992
+cls 400 / 992
+cls 500 / 992
+cls 600 / 992
+cls 700 / 992
+cls 800 / 992
+cls 900 / 992
+cls 992 / 992
+{
+  "run": "dual_seed5",
+  "split": "test",
+  "n": 992,
+  "checkpoint": "task_specific_best",
+  "threshold": 0.5,
+  "limited": false,
+  "tumor_positive_masks": 853,
+  "dice": 0.8243722567705934,
+  "iou": 0.7487770983231258,
+  "no_tumor_n": 139,
+  "no_tumor_any_false_positive": 0.03597122302158273,
+  "empty_tumor_masks": 0,
+  "accuracy": 0.8014112903225806,
+  "classification_report": {
+    "0": {
+      "precision": 1.0,
+      "recall": 0.40711462450592883,
+      "f1-score": 0.5786516853932585,
+      "support": 253.0
+    },
+    "1": {
+      "precision": 0.9012738853503185,
+      "recall": 0.9433333333333334,
+      "f1-score": 0.9218241042345277,
+      "support": 300.0
+    },
+    "2": {
+      "precision": 0.9933554817275747,
+      "recall": 0.9966666666666667,
+      "f1-score": 0.995008319467554,
+      "support": 300.0
+    },
+    "3": {
+      "precision": 0.40145985401459855,
+      "recall": 0.7913669064748201,
+      "f1-score": 0.5326876513317191,
+      "support": 139.0
+    },
+    "accuracy": 0.8014112903225806,
+    "macro avg": {
+      "precision": 0.824022305273123,
+      "recall": 0.7846203827451872,
+      "f1-score": 0.7570429401067649,
+      "support": 992.0
+    },
+    "weighted avg": {
+      "precision": 0.8842658566848762,
+      "recall": 0.8014112903225806,
+      "f1-score": 0.8019074466232136,
+      "support": 992.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      103,
+      1,
+      0,
+      149
+    ],
+    [
+      0,
+      283,
+      2,
+      15
+    ],
+    [
+      0,
+      1,
+      299,
+      0
+    ],
+    [
+      0,
+      29,
+      0,
+      110
+    ]
+  ]
+}
+Saved: /data/yahyaisaac/mml/revision/evaluation/test/dual_seed5_best
+Wed Dec  2 20:11:27 CST 2026: Completed dual_seed5
+Wed Dec  2 20:11:27 CST 2026: Evaluating seg_seed42
+2026-12-02 20:11:28.117392: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:479] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-02 20:11:28.141506: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:10575] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-02 20:11:28.141546: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1442] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-02 20:11:30.342314: E external/local_xla/xla/stream_executor/cuda/cuda_driver.cc:282] failed call to cuInit: CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected
+SEG bn:(None, 16, 16, 1792)
+seg 100 / 992
+seg 200 / 992
+seg 300 / 992
+seg 400 / 992
+seg 500 / 992
+seg 600 / 992
+seg 700 / 992
+seg 800 / 992
+seg 900 / 992
+seg 992 / 992
+{
+  "run": "seg_seed42",
+  "split": "test",
+  "n": 992,
+  "checkpoint": "task_specific_best",
+  "threshold": 0.5,
+  "limited": false,
+  "tumor_positive_masks": 853,
+  "dice": 0.8669333178084011,
+  "iou": 0.8003860440749987,
+  "no_tumor_n": 139,
+  "no_tumor_any_false_positive": 0.0,
+  "empty_tumor_masks": 0
+}
+Saved: /data/yahyaisaac/mml/revision/evaluation/test/seg_seed42_best
+Wed Dec  2 20:18:51 CST 2026: Completed seg_seed42
+Wed Dec  2 20:18:51 CST 2026: Evaluating cls_seed42
+2026-12-02 20:18:51.978590: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:479] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-02 20:18:52.003240: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:10575] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-02 20:18:52.003280: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1442] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-02 20:18:54.213440: E external/local_xla/xla/stream_executor/cuda/cuda_driver.cc:282] failed call to cuInit: CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected
+SEG bn:(None, 16, 16, 1792)
+cls 100 / 992
+cls 200 / 992
+cls 300 / 992
+cls 400 / 992
+cls 500 / 992
+cls 600 / 992
+cls 700 / 992
+cls 800 / 992
+cls 900 / 992
+cls 992 / 992
+{
+  "run": "cls_seed42",
+  "split": "test",
+  "n": 992,
+  "checkpoint": "task_specific_best",
+  "threshold": 0.5,
+  "limited": false,
+  "accuracy": 0.9868951612903226,
+  "classification_report": {
+    "0": {
+      "precision": 1.0,
+      "recall": 0.9960474308300395,
+      "f1-score": 0.998019801980198,
+      "support": 253.0
+    },
+    "1": {
+      "precision": 0.9864406779661017,
+      "recall": 0.97,
+      "f1-score": 0.9781512605042016,
+      "support": 300.0
+    },
+    "2": {
+      "precision": 0.9933554817275747,
+      "recall": 0.9966666666666667,
+      "f1-score": 0.995008319467554,
+      "support": 300.0
+    },
+    "3": {
+      "precision": 0.9513888888888888,
+      "recall": 0.9856115107913669,
+      "f1-score": 0.9681978798586571,
+      "support": 139.0
+    },
+    "accuracy": 0.9868951612903226,
+    "macro avg": {
+      "precision": 0.9827962621456413,
+      "recall": 0.9870814020720183,
+      "f1-score": 0.9848443154526527,
+      "support": 992.0
+    },
+    "weighted avg": {
+      "precision": 0.9870785317173977,
+      "recall": 0.9868951612903226,
+      "f1-score": 0.9869217632992642,
+      "support": 992.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      252,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      291,
+      2,
+      7
+    ],
+    [
+      0,
+      1,
+      299,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      137
+    ]
+  ]
+}
+Saved: /data/yahyaisaac/mml/revision/evaluation/test/cls_seed42_best
+Wed Dec  2 20:24:24 CST 2026: Completed cls_seed42
+Wed Dec  2 20:24:24 CST 2026: Evaluating dual_seed42_no_progressive_bs4-4-4
+2026-12-02 20:24:25.237104: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:479] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-02 20:24:25.261532: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:10575] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-02 20:24:25.261572: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1442] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-02 20:24:27.542071: E external/local_xla/xla/stream_executor/cuda/cuda_driver.cc:282] failed call to cuInit: CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected
+SEG bn:(None, 16, 16, 1792)
+seg 100 / 992
+seg 200 / 992
+seg 300 / 992
+seg 400 / 992
+seg 500 / 992
+seg 600 / 992
+seg 700 / 992
+seg 800 / 992
+seg 900 / 992
+seg 992 / 992
+cls 100 / 992
+cls 200 / 992
+cls 300 / 992
+cls 400 / 992
+cls 500 / 992
+cls 600 / 992
+cls 700 / 992
+cls 800 / 992
+cls 900 / 992
+cls 992 / 992
+{
+  "run": "dual_seed42_no_progressive_bs4-4-4",
+  "split": "test",
+  "n": 992,
+  "checkpoint": "task_specific_best",
+  "threshold": 0.5,
+  "limited": false,
+  "tumor_positive_masks": 853,
+  "dice": 0.8624882764987973,
+  "iou": 0.7990646118360233,
+  "no_tumor_n": 139,
+  "no_tumor_any_false_positive": 0.0,
+  "empty_tumor_masks": 0,
+  "accuracy": 0.9727822580645161,
+  "classification_report": {
+    "0": {
+      "precision": 0.9880952380952381,
+      "recall": 0.9841897233201581,
+      "f1-score": 0.9861386138613861,
+      "support": 253.0
+    },
+    "1": {
+      "precision": 0.9823943661971831,
+      "recall": 0.93,
+      "f1-score": 0.9554794520547946,
+      "support": 300.0
+    },
+    "2": {
+      "precision": 0.9835526315789473,
+      "recall": 0.9966666666666667,
+      "f1-score": 0.990066225165563,
+      "support": 300.0
+    },
+    "3": {
+      "precision": 0.9078947368421053,
+      "recall": 0.9928057553956835,
+      "f1-score": 0.9484536082474228,
+      "support": 139.0
+    },
+    "accuracy": 0.9727822580645161,
+    "macro avg": {
+      "precision": 0.9654842431783685,
+      "recall": 0.9759155363456271,
+      "f1-score": 0.9700344748322915,
+      "support": 992.0
+    },
+    "weighted avg": {
+      "precision": 0.97375964011289,
+      "recall": 0.9727822580645161,
+      "f1-score": 0.9727740161486187,
+      "support": 992.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      249,
+      3,
+      1,
+      0
+    ],
+    [
+      3,
+      279,
+      4,
+      14
+    ],
+    [
+      0,
+      1,
+      299,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      138
+    ]
+  ]
+}
+Saved: /data/yahyaisaac/mml/revision/evaluation/test/dual_seed42_no_progressive_bs4-4-4_best
+Wed Dec  2 20:37:21 CST 2026: Completed dual_seed42_no_progressive_bs4-4-4
+Wed Dec  2 20:37:21 CST 2026: Evaluating dual_seed42_bs4-4-4
+2026-12-02 20:37:22.129881: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:479] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-02 20:37:22.154115: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:10575] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-02 20:37:22.154154: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1442] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-02 20:37:24.428460: E external/local_xla/xla/stream_executor/cuda/cuda_driver.cc:282] failed call to cuInit: CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected
+SEG bn:(None, 16, 16, 1792)
+seg 100 / 992
+seg 200 / 992
+seg 300 / 992
+seg 400 / 992
+seg 500 / 992
+seg 600 / 992
+seg 700 / 992
+seg 800 / 992
+seg 900 / 992
+seg 992 / 992
+cls 100 / 992
+cls 200 / 992
+cls 300 / 992
+cls 400 / 992
+cls 500 / 992
+cls 600 / 992
+cls 700 / 992
+cls 800 / 992
+cls 900 / 992
+cls 992 / 992
+{
+  "run": "dual_seed42_bs4-4-4",
+  "split": "test",
+  "n": 992,
+  "checkpoint": "task_specific_best",
+  "threshold": 0.5,
+  "limited": false,
+  "tumor_positive_masks": 853,
+  "dice": 0.865983049223716,
+  "iou": 0.8009275972646742,
+  "no_tumor_n": 139,
+  "no_tumor_any_false_positive": 0.0,
+  "empty_tumor_masks": 0,
+  "accuracy": 0.9768145161290323,
+  "classification_report": {
+    "0": {
+      "precision": 0.996,
+      "recall": 0.9841897233201581,
+      "f1-score": 0.9900596421471173,
+      "support": 253.0
+    },
+    "1": {
+      "precision": 0.986013986013986,
+      "recall": 0.94,
+      "f1-score": 0.962457337883959,
+      "support": 300.0
+    },
+    "2": {
+      "precision": 0.9933554817275747,
+      "recall": 0.9966666666666667,
+      "f1-score": 0.995008319467554,
+      "support": 300.0
+    },
+    "3": {
+      "precision": 0.896774193548387,
+      "recall": 1.0,
+      "f1-score": 0.945578231292517,
+      "support": 139.0
+    },
+    "accuracy": 0.9768145161290323,
+    "macro avg": {
+      "precision": 0.9680359153224869,
+      "recall": 0.9802140974967062,
+      "f1-score": 0.9732758826977869,
+      "support": 992.0
+    },
+    "weighted avg": {
+      "precision": 0.9782766665581593,
+      "recall": 0.9768145161290323,
+      "f1-score": 0.9769759685668694,
+      "support": 992.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      249,
+      3,
+      1,
+      0
+    ],
+    [
+      1,
+      282,
+      1,
+      16
+    ],
+    [
+      0,
+      1,
+      299,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      139
+    ]
+  ]
+}
+Saved: /data/yahyaisaac/mml/revision/evaluation/test/dual_seed42_bs4-4-4_best
+Wed Dec  2 20:50:07 CST 2026: Completed dual_seed42_bs4-4-4
+Wed Dec  2 20:50:07 CST 2026: Evaluating shared_dual_seed42_no_progressive_bs4-4-4
+2026-12-02 20:50:08.029672: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:479] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-02 20:50:08.053695: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:10575] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-02 20:50:08.053733: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1442] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-02 20:50:10.260926: E external/local_xla/xla/stream_executor/cuda/cuda_driver.cc:282] failed call to cuInit: CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected
+SEG bn:(None, 16, 16, 1792)
+Using ONE shared EfficientNetB4 encoder
+seg 100 / 992
+seg 200 / 992
+seg 300 / 992
+seg 400 / 992
+seg 500 / 992
+seg 600 / 992
+seg 700 / 992
+seg 800 / 992
+seg 900 / 992
+seg 992 / 992
+cls 100 / 992
+cls 200 / 992
+cls 300 / 992
+cls 400 / 992
+cls 500 / 992
+cls 600 / 992
+cls 700 / 992
+cls 800 / 992
+cls 900 / 992
+cls 992 / 992
+{
+  "run": "shared_dual_seed42_no_progressive_bs4-4-4",
+  "split": "test",
+  "n": 992,
+  "checkpoint": "task_specific_best",
+  "threshold": 0.5,
+  "limited": false,
+  "tumor_positive_masks": 853,
+  "dice": 0.861024701195266,
+  "iou": 0.7962032929087112,
+  "no_tumor_n": 139,
+  "no_tumor_any_false_positive": 0.02877697841726619,
+  "empty_tumor_masks": 0,
+  "accuracy": 0.96875,
+  "classification_report": {
+    "0": {
+      "precision": 0.988,
+      "recall": 0.9762845849802372,
+      "f1-score": 0.9821073558648111,
+      "support": 253.0
+    },
+    "1": {
+      "precision": 0.9656357388316151,
+      "recall": 0.9366666666666666,
+      "f1-score": 0.9509306260575296,
+      "support": 300.0
+    },
+    "2": {
+      "precision": 0.9801980198019802,
+      "recall": 0.99,
+      "f1-score": 0.9850746268656716,
+      "support": 300.0
+    },
+    "3": {
+      "precision": 0.918918918918919,
+      "recall": 0.9784172661870504,
+      "f1-score": 0.9477351916376306,
+      "support": 139.0
+    },
+    "accuracy": 0.96875,
+    "macro avg": {
+      "precision": 0.9631881693881286,
+      "recall": 0.9703421294584886,
+      "f1-score": 0.9664619501064109,
+      "support": 992.0
+    },
+    "weighted avg": {
+      "precision": 0.9691974368143229,
+      "recall": 0.96875,
+      "f1-score": 0.9687600086173269,
+      "support": 992.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      247,
+      5,
+      1,
+      0
+    ],
+    [
+      2,
+      281,
+      5,
+      12
+    ],
+    [
+      1,
+      2,
+      297,
+      0
+    ],
+    [
+      0,
+      3,
+      0,
+      136
+    ]
+  ]
+}
+Saved: /data/yahyaisaac/mml/revision/evaluation/test/shared_dual_seed42_no_progressive_bs4-4-4_best
+Wed Dec  2 21:02:38 CST 2026: Completed shared_dual_seed42_no_progressive_bs4-4-4
+Wed Dec  2 21:02:38 CST 2026: Evaluating shared full model
+2026-12-02 21:02:39.452893: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:479] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-02 21:02:39.477055: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:10575] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-02 21:02:39.477095: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1442] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-02 21:02:41.694084: E external/local_xla/xla/stream_executor/cuda/cuda_driver.cc:282] failed call to cuInit: CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected
+SEG bn:(None, 16, 16, 1792)
+Using ONE shared EfficientNetB4 encoder
+both 100 / 992
+both 200 / 992
+both 300 / 992
+both 400 / 992
+both 500 / 992
+both 600 / 992
+both 700 / 992
+both 800 / 992
+both 900 / 992
+both 992 / 992
+{
+  "run": "shared_dual_seed42_no_progressive_bs4-4-4",
+  "split": "test",
+  "n": 992,
+  "checkpoint": "final",
+  "threshold": 0.5,
+  "limited": false,
+  "tumor_positive_masks": 853,
+  "dice": 0.8556893217282852,
+  "iou": 0.791325875544805,
+  "no_tumor_n": 139,
+  "no_tumor_any_false_positive": 0.02877697841726619,
+  "empty_tumor_masks": 0,
+  "accuracy": 0.9717741935483871,
+  "classification_report": {
+    "0": {
+      "precision": 0.9920948616600791,
+      "recall": 0.9920948616600791,
+      "f1-score": 0.9920948616600791,
+      "support": 253.0
+    },
+    "1": {
+      "precision": 0.9789473684210527,
+      "recall": 0.93,
+      "f1-score": 0.9538461538461539,
+      "support": 300.0
+    },
+    "2": {
+      "precision": 0.9739413680781759,
+      "recall": 0.9966666666666667,
+      "f1-score": 0.985172981878089,
+      "support": 300.0
+    },
+    "3": {
+      "precision": 0.9183673469387755,
+      "recall": 0.9712230215827338,
+      "f1-score": 0.9440559440559441,
+      "support": 139.0
+    },
+    "accuracy": 0.9717741935483871,
+    "macro avg": {
+      "precision": 0.9658377362745207,
+      "recall": 0.97249613747737,
+      "f1-score": 0.9687924853600666,
+      "support": 992.0
+    },
+    "weighted avg": {
+      "precision": 0.9722980667079217,
+      "recall": 0.9717741935483871,
+      "f1-score": 0.9717031420776705,
+      "support": 992.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      251,
+      1,
+      1,
+      0
+    ],
+    [
+      2,
+      279,
+      7,
+      12
+    ],
+    [
+      0,
+      1,
+      299,
+      0
+    ],
+    [
+      0,
+      4,
+      0,
+      135
+    ]
+  ]
+}
+Saved: /data/yahyaisaac/mml/revision/evaluation/test/shared_dual_seed42_no_progressive_bs4-4-4_final
+Wed Dec  2 21:10:01 CST 2026: All evaluations completed

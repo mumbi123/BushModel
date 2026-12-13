@@ -1,0 +1,18 @@
+2026-11-29 16:26:37.662423: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:479] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-11-29 16:26:37.686326: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:10575] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-11-29 16:26:37.686362: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1442] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+SEG bn:(None, 16, 16, 1792)
+Phase 1 trainable seg encoder 416 cls encoder 416 active model params 67944465
+2026-11-29 16:29:09.443901: E tensorflow/core/grappler/optimizers/meta_optimizer.cc:961] layout failed: INVALID_ARGUMENT: Size of values 0 does not match size of permutation 4 @ fanin shape intrainer/inner/enc_cls/block1b_drop/dropout/SelectV2-2-TransposeNHWCToNCHW-LayoutOptimizer
+Best val_dice: 0.000000
+Best val_cls_acc: 0.000000
+2/2 - 190s - loss: 13.9736 - dice: 0.0386 - fg_iou: 0.0198 - cls_acc: 0.6250 - val_loss: 14.3959 - val_dice: 0.0000e+00 - val_fg_iou: 0.0000e+00 - val_cls_acc: 0.0000e+00 - lr: 3.7500e-05 - 190s/epoch - 95s/step
+Phase 2 trainable seg encoder 416 cls encoder 416 active model params 67944465
+Epoch 2/2
+2026-11-29 16:32:11.931975: E tensorflow/core/grappler/optimizers/meta_optimizer.cc:961] layout failed: INVALID_ARGUMENT: Size of values 0 does not match size of permutation 4 @ fanin shape intrainer/inner/enc_cls/block1b_drop/dropout/SelectV2-2-TransposeNHWCToNCHW-LayoutOptimizer
+2/2 - 168s - loss: 12.4798 - dice: 0.0403 - fg_iou: 0.0207 - cls_acc: 0.8750 - val_loss: 14.1811 - val_dice: 0.0000e+00 - val_fg_iou: 0.0000e+00 - val_cls_acc: 0.0000e+00 - lr: 3.0000e-05 - 168s/epoch - 84s/step
+Phase 3 trainable seg encoder 416 cls encoder 416 active model params 67944465
+Epoch 3/3
+2026-11-29 16:35:04.411165: E tensorflow/core/grappler/optimizers/meta_optimizer.cc:961] layout failed: INVALID_ARGUMENT: Size of values 0 does not match size of permutation 4 @ fanin shape intrainer/inner/enc_cls/block1b_drop/dropout/SelectV2-2-TransposeNHWCToNCHW-LayoutOptimizer
+2/2 - 168s - loss: 11.6664 - dice: 0.0417 - fg_iou: 0.0214 - cls_acc: 1.0000 - val_loss: 14.2191 - val_dice: 0.0000e+00 - val_fg_iou: 0.0000e+00 - val_cls_acc: 0.0000e+00 - lr: 1.7333e-05 - 168s/epoch - 84s/step
+Completed: /data/yahyaisaac/mml/revision/output/dual_seed42_no_progressive_smoke

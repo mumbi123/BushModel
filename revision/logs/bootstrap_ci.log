@@ -1,0 +1,39 @@
+                                     experiment                  metric  n_images  n_groups    mean  ci_lower  ci_upper
+                                cls_seed42_best                accuracy       992       984 98.6895   97.8831   99.3946
+                               dual_seed42_best                    dice       853       845 86.5473   85.1284   87.8624
+                               dual_seed42_best                     iou       853       845 79.9470   78.3941   81.4201
+                               dual_seed42_best                accuracy       992       984 97.5806   96.5657   98.5046
+                               dual_seed42_best no_tumor_false_positive       139       139  0.0000    0.0000    0.0000
+                       dual_seed42_bs4-4-4_best                    dice       853       845 86.5983   85.2243   87.8994
+                       dual_seed42_bs4-4-4_best                     iou       853       845 80.0928   78.5783   81.5204
+                       dual_seed42_bs4-4-4_best                accuracy       992       984 97.6815   96.6700   98.5901
+                       dual_seed42_bs4-4-4_best no_tumor_false_positive       139       139  0.0000    0.0000    0.0000
+        dual_seed42_no_progressive_bs4-4-4_best                    dice       853       845 86.2488   84.7795   87.6314
+        dual_seed42_no_progressive_bs4-4-4_best                     iou       853       845 79.9065   78.3308   81.4155
+        dual_seed42_no_progressive_bs4-4-4_best                accuracy       992       984 97.2782   96.1809   98.2863
+        dual_seed42_no_progressive_bs4-4-4_best no_tumor_false_positive       139       139  0.0000    0.0000    0.0000
+                                dual_seed5_best                    dice       853       845 82.4372   80.8765   83.9813
+                                dual_seed5_best                     iou       853       845 74.8777   73.2083   76.4932
+                                dual_seed5_best                accuracy       992       984 80.1411   77.6542   82.6134
+                                dual_seed5_best no_tumor_false_positive       139       139  3.5971    0.7194    7.1942
+                                dual_seed7_best                    dice       853       845 86.9714   85.6859   88.2080
+                                dual_seed7_best                     iou       853       845 80.3577   78.8995   81.7548
+                                dual_seed7_best                accuracy       992       984 97.6815   96.6667   98.5873
+                                dual_seed7_best no_tumor_false_positive       139       139  0.0000    0.0000    0.0000
+               no_cbam_dual_seed42_bs4-4-4_best                    dice       853       845 86.1455   84.6990   87.5237
+               no_cbam_dual_seed42_bs4-4-4_best                     iou       853       845 79.7192   78.1706   81.2225
+               no_cbam_dual_seed42_bs4-4-4_best                accuracy       992       984 97.0766   95.9637   98.0905
+               no_cbam_dual_seed42_bs4-4-4_best no_tumor_false_positive       139       139  0.0000    0.0000    0.0000
+                                seg_seed42_best                    dice       853       845 86.6933   85.3478   87.9607
+                                seg_seed42_best                     iou       853       845 80.0386   78.5455   81.4536
+                                seg_seed42_best no_tumor_false_positive       139       139  0.0000    0.0000    0.0000
+ shared_dual_seed42_no_progressive_bs4-4-4_best                    dice       853       845 86.1025   84.6286   87.4650
+ shared_dual_seed42_no_progressive_bs4-4-4_best                     iou       853       845 79.6203   78.0072   81.1297
+ shared_dual_seed42_no_progressive_bs4-4-4_best                accuracy       992       984 96.8750   95.7404   97.8916
+ shared_dual_seed42_no_progressive_bs4-4-4_best no_tumor_false_positive       139       139  2.8777    0.7194    5.7554
+shared_dual_seed42_no_progressive_bs4-4-4_final                    dice       853       845 85.5689   84.0342   86.9952
+shared_dual_seed42_no_progressive_bs4-4-4_final                     iou       853       845 79.1326   77.4759   80.6825
+shared_dual_seed42_no_progressive_bs4-4-4_final                accuracy       992       984 97.1774   96.0646   98.1873
+shared_dual_seed42_no_progressive_bs4-4-4_final no_tumor_false_positive       139       139  2.8777    0.7194    5.7554
+
+Saved bootstrap confidence intervals.

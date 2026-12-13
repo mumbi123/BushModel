@@ -1,0 +1,44 @@
+2026-12-03 20:10:19.478569: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-03 20:10:19.497330: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:479] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-03 20:10:19.528392: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:10575] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-03 20:10:19.528453: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1442] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-03 20:10:19.544737: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-03 20:10:20.675820: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+2026-12-03 20:10:22.306975: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1928] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 22187 MB memory:  -> device: 0, name: NVIDIA GeForce RTX 4090 D, pci bus id: 0000:86:00.0, compute capability: 8.9
+SEG bn:(None, 16, 16, 1792)
+Benchmarking: seg
+Input shape: [1, 512, 512, 1]
+2026-12-03 20:11:05.594285: I external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:465] Loaded cuDNN version 8907
+2026-12-03 20:11:10.348536: I tensorflow/core/grappler/devices.cc:66] Number of eligible GPUs (core count >= 8, compute capability >= 0.0): 1
+2026-12-03 20:11:10.348733: I tensorflow/core/grappler/clusters/single_machine.cc:361] Starting new session
+2026-12-03 20:11:10.353577: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1928] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 22187 MB memory:  -> device: 0, name: NVIDIA GeForce RTX 4090 D, pci bus id: 0000:86:00.0, compute capability: 8.9
+WARNING:tensorflow:From /data/yahyaisaac/envs/mml/lib/python3.12/site-packages/tensorflow/python/profiler/internal/flops_registry.py:140: tensor_shape_from_node_def_name (from tensorflow.python.framework.graph_util_impl) is deprecated and will be removed in a future version.
+Instructions for updating:
+This API was designed for TensorFlow v1. See https://www.tensorflow.org/guide/migrate for instructions on how to migrate your code to TensorFlow v2.
+{
+  "model": "seg",
+  "run": "seg_seed42",
+  "gpu": "NVIDIA GeForce RTX 4090 D",
+  "tensorflow": "2.16.2",
+  "input_shape": [
+    1,
+    512,
+    512,
+    1
+  ],
+  "precision": "FP32; TF32 disabled",
+  "warmup_iterations": 20,
+  "measured_iterations": 100,
+  "deployment_parameters": 48778618,
+  "deployment_trainable_parameters": 31096635,
+  "flops": 57445681743,
+  "flops_error": null,
+  "mean_latency_ms": 24.751781206578016,
+  "median_latency_ms": 23.552628234028816,
+  "p95_latency_ms": 33.29919325187802,
+  "throughput_images_sec": 40.40113281763499,
+  "baseline_tf_memory_mib": 312.98388671875,
+  "peak_tf_memory_mib": 541.676513671875,
+  "checkpoint_size_mib": 187.45673370361328
+}

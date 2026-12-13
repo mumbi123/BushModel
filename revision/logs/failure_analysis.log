@@ -1,0 +1,13 @@
+                                     experiment  classification_errors  tumor_as_no_tumor  no_tumor_as_tumor  tumor_images  dice_below_0.5  dice_below_0.8  dice_zero  median_dice  empty_prediction_on_tumor  false_positive_no_tumor
+                                cls_seed42_best                   13.0                7.0                2.0           NaN             NaN             NaN        NaN          NaN                        NaN                      NaN
+                               dual_seed42_best                   24.0               16.0                1.0         853.0            47.0           151.0       19.0     0.940421                        6.0                      0.0
+                       dual_seed42_bs4-4-4_best                   23.0               16.0                0.0         853.0            46.0           152.0       22.0     0.941484                        7.0                      0.0
+        dual_seed42_no_progressive_bs4-4-4_best                   27.0               14.0                1.0         853.0            54.0           141.0       28.0     0.942551                       17.0                      0.0
+                                dual_seed5_best                  197.0              164.0               29.0         853.0            74.0           213.0       34.0     0.917861                       26.0                      5.0
+                                dual_seed7_best                   23.0               15.0                0.0         853.0            42.0           141.0       18.0     0.942646                        4.0                      0.0
+               no_cbam_dual_seed42_bs4-4-4_best                   29.0               18.0                2.0         853.0            54.0           152.0       26.0     0.943086                       13.0                      0.0
+                                seg_seed42_best                    NaN                NaN                NaN         853.0            42.0           152.0       18.0     0.941454                        8.0                      0.0
+ shared_dual_seed42_no_progressive_bs4-4-4_best                   31.0               12.0                3.0         853.0            58.0           158.0       24.0     0.942040                       11.0                      4.0
+shared_dual_seed42_no_progressive_bs4-4-4_final                   28.0               12.0                4.0         853.0            60.0           160.0       29.0     0.942325                       13.0                      4.0
+
+Failure analysis saved.

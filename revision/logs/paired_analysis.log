@@ -1,0 +1,15 @@
+                   comparison   metric  n_images  n_groups  difference  ci_lower  ci_upper  p_value   p_holm  significant
+             Dual_vs_seg_only     dice       853       845     -0.1460   -0.8520    0.5237 0.685231 1.000000        False
+             Dual_vs_seg_only      iou       853       845     -0.0916   -0.7774    0.5763 0.789121 1.000000        False
+             Dual_vs_cls_only accuracy       992       984     -1.1089   -2.0141   -0.3021 0.019098 0.229177        False
+Progressive_vs_no_progressive     dice       853       845      0.3495   -0.4580    1.1730 0.398960 1.000000        False
+Progressive_vs_no_progressive      iou       853       845      0.1863   -0.6084    0.9992 0.643636 1.000000        False
+Progressive_vs_no_progressive accuracy       992       984      0.4032   -0.5025    1.3078 0.503050 1.000000        False
+               Dual_vs_shared     dice       853       845      0.1464   -0.6966    0.9988 0.735626 1.000000        False
+               Dual_vs_shared      iou       853       845      0.2861   -0.5659    1.1526 0.518648 1.000000        False
+               Dual_vs_shared accuracy       992       984      0.4032   -0.6054    1.4127 0.550945 1.000000        False
+              CBAM_vs_no_CBAM     dice       853       845      0.4528   -0.1888    1.1059 0.171583 1.000000        False
+              CBAM_vs_no_CBAM      iou       853       845      0.3736   -0.2689    1.0242 0.260274 1.000000        False
+              CBAM_vs_no_CBAM accuracy       992       984      0.6048   -0.2028    1.5106 0.264274 1.000000        False
+
+Saved paired comparisons.

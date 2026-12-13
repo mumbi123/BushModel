@@ -1,0 +1,30 @@
+2026-12-02 20:11:28.117392: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:479] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-02 20:11:28.141506: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:10575] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-02 20:11:28.141546: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1442] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-02 20:11:30.342314: E external/local_xla/xla/stream_executor/cuda/cuda_driver.cc:282] failed call to cuInit: CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected
+SEG bn:(None, 16, 16, 1792)
+seg 100 / 992
+seg 200 / 992
+seg 300 / 992
+seg 400 / 992
+seg 500 / 992
+seg 600 / 992
+seg 700 / 992
+seg 800 / 992
+seg 900 / 992
+seg 992 / 992
+{
+  "run": "seg_seed42",
+  "split": "test",
+  "n": 992,
+  "checkpoint": "task_specific_best",
+  "threshold": 0.5,
+  "limited": false,
+  "tumor_positive_masks": 853,
+  "dice": 0.8669333178084011,
+  "iou": 0.8003860440749987,
+  "no_tumor_n": 139,
+  "no_tumor_any_false_positive": 0.0,
+  "empty_tumor_masks": 0
+}
+Saved: /data/yahyaisaac/mml/revision/evaluation/test/seg_seed42_best

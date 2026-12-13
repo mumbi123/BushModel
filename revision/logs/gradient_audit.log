@@ -1,0 +1,151 @@
+2026-11-27 21:56:44.921642: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:479] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-11-27 21:56:45.165452: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:10575] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-11-27 21:56:45.165503: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1442] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+Matplotlib created a temporary cache directory at /tmp/matplotlib-kfakfxll because the default path (/home/abc/.config/matplotlib) is not a writable directory; it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+Building original architecture...
+SEG bn:(None, 16, 16, 1792)
+Segmentation encoder variables: 416
+Classification encoder variables: 416
+{
+  "image": "/data/yahyaisaac/mml/segmentation_task/train/images/brisc2025_train_00224_gl_ax_t1.jpg",
+  "label": 0,
+  "seg_loss_to_seg_norm": 8.286421775817871,
+  "cls_loss_to_seg_norm": 0.0,
+  "seg_loss_to_cls_norm": 0.0,
+  "cls_loss_to_cls_norm": 116.03062438964844,
+  "cls_to_seg_connected_variables": 0,
+  "seg_to_cls_connected_variables": 0,
+  "shared_gradient_variables": 0
+}
+{
+  "image": "/data/yahyaisaac/mml/segmentation_task/train/images/brisc2025_train_00925_gl_sa_t1.jpg",
+  "label": 0,
+  "seg_loss_to_seg_norm": 8.376115798950195,
+  "cls_loss_to_seg_norm": 0.0,
+  "seg_loss_to_cls_norm": 0.0,
+  "cls_loss_to_cls_norm": 116.34603881835938,
+  "cls_to_seg_connected_variables": 0,
+  "seg_to_cls_connected_variables": 0,
+  "shared_gradient_variables": 0
+}
+{
+  "image": "/data/yahyaisaac/mml/segmentation_task/train/images/brisc2025_train_00194_gl_ax_t1.jpg",
+  "label": 0,
+  "seg_loss_to_seg_norm": 8.251391410827637,
+  "cls_loss_to_seg_norm": 0.0,
+  "seg_loss_to_cls_norm": 0.0,
+  "cls_loss_to_cls_norm": 116.40220642089844,
+  "cls_to_seg_connected_variables": 0,
+  "seg_to_cls_connected_variables": 0,
+  "shared_gradient_variables": 0
+}
+{
+  "image": "/data/yahyaisaac/mml/segmentation_task/train/images/brisc2025_train_01555_me_ax_t1.jpg",
+  "label": 1,
+  "seg_loss_to_seg_norm": 8.181785583496094,
+  "cls_loss_to_seg_norm": 0.0,
+  "seg_loss_to_cls_norm": 0.0,
+  "cls_loss_to_cls_norm": 73.4203109741211,
+  "cls_to_seg_connected_variables": 0,
+  "seg_to_cls_connected_variables": 0,
+  "shared_gradient_variables": 0
+}
+{
+  "image": "/data/yahyaisaac/mml/segmentation_task/train/images/brisc2025_train_01759_me_co_t1.jpg",
+  "label": 1,
+  "seg_loss_to_seg_norm": 8.529518127441406,
+  "cls_loss_to_seg_norm": 0.0,
+  "seg_loss_to_cls_norm": 0.0,
+  "cls_loss_to_cls_norm": 72.33787536621094,
+  "cls_to_seg_connected_variables": 0,
+  "seg_to_cls_connected_variables": 0,
+  "shared_gradient_variables": 0
+}
+{
+  "image": "/data/yahyaisaac/mml/segmentation_task/train/images/brisc2025_train_01979_me_co_t1.jpg",
+  "label": 1,
+  "seg_loss_to_seg_norm": 8.342212677001953,
+  "cls_loss_to_seg_norm": 0.0,
+  "seg_loss_to_cls_norm": 0.0,
+  "cls_loss_to_cls_norm": 72.14569091796875,
+  "cls_to_seg_connected_variables": 0,
+  "seg_to_cls_connected_variables": 0,
+  "shared_gradient_variables": 0
+}
+{
+  "image": "/data/yahyaisaac/mml/segmentation_task/train/images/brisc2025_train_04348_pi_co_t1.jpg",
+  "label": 2,
+  "seg_loss_to_seg_norm": 8.331454277038574,
+  "cls_loss_to_seg_norm": 0.0,
+  "seg_loss_to_cls_norm": 0.0,
+  "cls_loss_to_cls_norm": 54.743812561035156,
+  "cls_to_seg_connected_variables": 0,
+  "seg_to_cls_connected_variables": 0,
+  "shared_gradient_variables": 0
+}
+{
+  "image": "/data/yahyaisaac/mml/segmentation_task/train/images/brisc2025_train_03806_pi_ax_t1.jpg",
+  "label": 2,
+  "seg_loss_to_seg_norm": 8.362289428710938,
+  "cls_loss_to_seg_norm": 0.0,
+  "seg_loss_to_cls_norm": 0.0,
+  "cls_loss_to_cls_norm": 55.0296516418457,
+  "cls_to_seg_connected_variables": 0,
+  "seg_to_cls_connected_variables": 0,
+  "shared_gradient_variables": 0
+}
+{
+  "image": "/data/yahyaisaac/mml/segmentation_task/train/images/brisc2025_train_03726_pi_ax_t1.jpg",
+  "label": 2,
+  "seg_loss_to_seg_norm": 8.408990859985352,
+  "cls_loss_to_seg_norm": 0.0,
+  "seg_loss_to_cls_norm": 0.0,
+  "cls_loss_to_cls_norm": 56.46513366699219,
+  "cls_to_seg_connected_variables": 0,
+  "seg_to_cls_connected_variables": 0,
+  "shared_gradient_variables": 0
+}
+{
+  "image": "/data/yahyaisaac/mml/classification_task/train/no_tumor/brisc2025_train_02867_no_co_t1.jpg",
+  "label": 3,
+  "seg_loss_to_seg_norm": 7.960716724395752,
+  "cls_loss_to_seg_norm": 0.0,
+  "seg_loss_to_cls_norm": 0.0,
+  "cls_loss_to_cls_norm": 164.5884246826172,
+  "cls_to_seg_connected_variables": 0,
+  "seg_to_cls_connected_variables": 0,
+  "shared_gradient_variables": 0
+}
+{
+  "image": "/data/yahyaisaac/mml/classification_task/train/no_tumor/brisc2025_train_03434_no_sa_t1.jpg",
+  "label": 3,
+  "seg_loss_to_seg_norm": 7.953897476196289,
+  "cls_loss_to_seg_norm": 0.0,
+  "seg_loss_to_cls_norm": 0.0,
+  "cls_loss_to_cls_norm": 164.62124633789062,
+  "cls_to_seg_connected_variables": 0,
+  "seg_to_cls_connected_variables": 0,
+  "shared_gradient_variables": 0
+}
+{
+  "image": "/data/yahyaisaac/mml/classification_task/train/no_tumor/brisc2025_train_03360_no_sa_t1.jpg",
+  "label": 3,
+  "seg_loss_to_seg_norm": 8.029934883117676,
+  "cls_loss_to_seg_norm": 0.0,
+  "seg_loss_to_cls_norm": 0.0,
+  "cls_loss_to_cls_norm": 164.7291259765625,
+  "cls_to_seg_connected_variables": 0,
+  "seg_to_cls_connected_variables": 0,
+  "shared_gradient_variables": 0
+}
+
+=== GRADIENT AUDIT SUMMARY ===
+{
+  "samples": 12,
+  "shared_encoder_variables": 0,
+  "maximum_cls_to_seg_gradient": 0.0,
+  "maximum_seg_to_cls_gradient": 0.0,
+  "maximum_shared_gradient_variables": 0,
+  "mean_seg_to_seg_gradient": 8.251227418581644,
+  "mean_cls_to_cls_gradient": 102.2383451461792
+}

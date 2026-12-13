@@ -1,0 +1,407 @@
+nohup: ignoring input
+2026-11-29 16:43:17.324008: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:479] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-11-29 16:43:17.348216: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:10575] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-11-29 16:43:17.348262: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1442] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+SEG bn:(None, 16, 16, 1792)
+Phase 1 trainable seg encoder 416 cls encoder 416 active model params 67944465
+Epoch 1/40
+2026-11-29 16:45:51.034689: E tensorflow/core/grappler/optimizers/meta_optimizer.cc:961] layout failed: INVALID_ARGUMENT: Size of values 0 does not match size of permutation 4 @ fanin shape intrainer/inner/enc_cls/block1b_drop/dropout/SelectV2-2-TransposeNHWCToNCHW-LayoutOptimizer
+Best val_dice: 0.163778
+Best val_cls_acc: 0.654795
+1521/1521 - 586s - loss: 10.5398 - dice: 0.5330 - fg_iou: 0.4372 - cls_acc: 0.4821 - val_loss: 10.6078 - val_dice: 0.1638 - val_fg_iou: 0.1321 - val_cls_acc: 0.6548 - lr: 3.7500e-05 - 586s/epoch - 385ms/step
+Epoch 2/40
+Best val_cls_acc: 0.897260
+1521/1521 - 383s - loss: 7.6526 - dice: 0.7492 - fg_iou: 0.6531 - cls_acc: 0.6736 - val_loss: 8.7401 - val_dice: 0.0685 - val_fg_iou: 0.0598 - val_cls_acc: 0.8973 - lr: 7.5000e-05 - 383s/epoch - 252ms/step
+Epoch 3/40
+Best val_cls_acc: 0.928767
+1521/1521 - 384s - loss: 6.0054 - dice: 0.7909 - fg_iou: 0.7031 - cls_acc: 0.7733 - val_loss: 8.0634 - val_dice: 0.1311 - val_fg_iou: 0.1101 - val_cls_acc: 0.9288 - lr: 1.1250e-04 - 384s/epoch - 253ms/step
+Epoch 4/40
+Best val_cls_acc: 0.936986
+1521/1521 - 385s - loss: 4.6408 - dice: 0.8047 - fg_iou: 0.7199 - cls_acc: 0.8119 - val_loss: 8.9140 - val_dice: 4.4350e-10 - val_fg_iou: 4.4350e-10 - val_cls_acc: 0.9370 - lr: 1.5000e-04 - 385s/epoch - 253ms/step
+Epoch 5/40
+1521/1521 - 382s - loss: 4.0033 - dice: 0.8194 - fg_iou: 0.7386 - cls_acc: 0.8279 - val_loss: 9.3844 - val_dice: 0.0015 - val_fg_iou: 0.0014 - val_cls_acc: 0.9178 - lr: 1.8750e-04 - 382s/epoch - 251ms/step
+Epoch 6/40
+1521/1521 - 382s - loss: 3.6982 - dice: 0.8154 - fg_iou: 0.7363 - cls_acc: 0.8491 - val_loss: 9.4068 - val_dice: 4.4350e-10 - val_fg_iou: 4.4350e-10 - val_cls_acc: 0.9151 - lr: 2.2500e-04 - 382s/epoch - 251ms/step
+Epoch 7/40
+Best val_cls_acc: 0.949315
+1521/1521 - 383s - loss: 3.7604 - dice: 0.8073 - fg_iou: 0.7308 - cls_acc: 0.8512 - val_loss: 9.2198 - val_dice: 4.4350e-10 - val_fg_iou: 4.4350e-10 - val_cls_acc: 0.9493 - lr: 2.6250e-04 - 383s/epoch - 252ms/step
+Epoch 8/40
+1521/1521 - 380s - loss: 3.6389 - dice: 0.8117 - fg_iou: 0.7338 - cls_acc: 0.8680 - val_loss: 9.5766 - val_dice: 4.4350e-10 - val_fg_iou: 4.4350e-10 - val_cls_acc: 0.8425 - lr: 3.0000e-04 - 380s/epoch - 250ms/step
+Epoch 9/40
+1521/1521 - 381s - loss: 3.2259 - dice: 0.8266 - fg_iou: 0.7492 - cls_acc: 0.8918 - val_loss: 8.5714 - val_dice: 0.0566 - val_fg_iou: 0.0519 - val_cls_acc: 0.9466 - lr: 3.0000e-04 - 381s/epoch - 251ms/step
+Epoch 10/40
+Best val_cls_acc: 0.956164
+1521/1521 - 382s - loss: 3.0981 - dice: 0.8348 - fg_iou: 0.7573 - cls_acc: 0.9037 - val_loss: 8.9875 - val_dice: 0.0018 - val_fg_iou: 9.2771e-04 - val_cls_acc: 0.9562 - lr: 3.0000e-04 - 382s/epoch - 251ms/step
+Epoch 11/40
+1521/1521 - 382s - loss: 2.9889 - dice: 0.8375 - fg_iou: 0.7616 - cls_acc: 0.9147 - val_loss: 9.0506 - val_dice: 4.4350e-10 - val_fg_iou: 4.4350e-10 - val_cls_acc: 0.9123 - lr: 3.0000e-04 - 382s/epoch - 251ms/step
+Epoch 12/40
+1521/1521 - 380s - loss: 2.7482 - dice: 0.8480 - fg_iou: 0.7738 - cls_acc: 0.9275 - val_loss: 10.3025 - val_dice: 4.4350e-10 - val_fg_iou: 4.4350e-10 - val_cls_acc: 0.9219 - lr: 3.0000e-04 - 380s/epoch - 250ms/step
+Epoch 13/40
+1521/1521 - 384s - loss: 2.6951 - dice: 0.8464 - fg_iou: 0.7732 - cls_acc: 0.9334 - val_loss: 26.7845 - val_dice: 4.4350e-10 - val_fg_iou: 4.4350e-10 - val_cls_acc: 0.8685 - lr: 3.0000e-04 - 384s/epoch - 253ms/step
+Epoch 14/40
+Best val_cls_acc: 0.963014
+1521/1521 - 382s - loss: 2.6045 - dice: 0.8573 - fg_iou: 0.7843 - cls_acc: 0.9369 - val_loss: 8.2740 - val_dice: 4.4350e-10 - val_fg_iou: 4.4350e-10 - val_cls_acc: 0.9630 - lr: 3.0000e-04 - 382s/epoch - 251ms/step
+Epoch 15/40
+1521/1521 - 381s - loss: 2.5895 - dice: 0.8573 - fg_iou: 0.7852 - cls_acc: 0.9344 - val_loss: 8.3882 - val_dice: 4.4350e-10 - val_fg_iou: 4.4350e-10 - val_cls_acc: 0.9493 - lr: 3.0000e-04 - 381s/epoch - 251ms/step
+Epoch 16/40
+Best val_cls_acc: 0.965753
+1521/1521 - 383s - loss: 2.5181 - dice: 0.8634 - fg_iou: 0.7921 - cls_acc: 0.9377 - val_loss: 8.4906 - val_dice: 0.0335 - val_fg_iou: 0.0313 - val_cls_acc: 0.9658 - lr: 3.0000e-04 - 383s/epoch - 252ms/step
+Epoch 17/40
+Best val_cls_acc: 0.968493
+1521/1521 - 383s - loss: 2.3300 - dice: 0.8639 - fg_iou: 0.7931 - cls_acc: 0.9522 - val_loss: 8.7433 - val_dice: 0.0085 - val_fg_iou: 0.0070 - val_cls_acc: 0.9685 - lr: 3.0000e-04 - 383s/epoch - 252ms/step
+Epoch 18/40
+1521/1521 - 382s - loss: 2.2961 - dice: 0.8591 - fg_iou: 0.7893 - cls_acc: 0.9543 - val_loss: 8.7001 - val_dice: 4.4350e-10 - val_fg_iou: 4.4350e-10 - val_cls_acc: 0.9589 - lr: 3.0000e-04 - 382s/epoch - 251ms/step
+Epoch 19/40
+1521/1521 - 381s - loss: 2.2963 - dice: 0.8694 - fg_iou: 0.7998 - cls_acc: 0.9530 - val_loss: 21.4642 - val_dice: 4.4350e-10 - val_fg_iou: 4.4350e-10 - val_cls_acc: 0.9096 - lr: 3.0000e-04 - 381s/epoch - 251ms/step
+Epoch 20/40
+1521/1521 - 382s - loss: 2.1644 - dice: 0.8734 - fg_iou: 0.8048 - cls_acc: 0.9610 - val_loss: 11.8406 - val_dice: 4.4350e-10 - val_fg_iou: 4.4350e-10 - val_cls_acc: 0.9397 - lr: 3.0000e-04 - 382s/epoch - 251ms/step
+Epoch 21/40
+1521/1521 - 381s - loss: 2.1482 - dice: 0.8713 - fg_iou: 0.8026 - cls_acc: 0.9586 - val_loss: 9.6933 - val_dice: 3.0265e-10 - val_fg_iou: 3.0265e-10 - val_cls_acc: 0.9260 - lr: 3.0000e-04 - 381s/epoch - 251ms/step
+Epoch 22/40
+Best val_dice: 0.322919
+1521/1521 - 382s - loss: 2.0425 - dice: 0.8800 - fg_iou: 0.8115 - cls_acc: 0.9655 - val_loss: 6.2756 - val_dice: 0.3229 - val_fg_iou: 0.2933 - val_cls_acc: 0.9589 - lr: 3.0000e-04 - 382s/epoch - 251ms/step
+Epoch 23/40
+Best val_cls_acc: 0.971233
+1521/1521 - 383s - loss: 2.0818 - dice: 0.8811 - fg_iou: 0.8133 - cls_acc: 0.9648 - val_loss: 9.2451 - val_dice: 0.0083 - val_fg_iou: 0.0079 - val_cls_acc: 0.9712 - lr: 3.0000e-04 - 383s/epoch - 252ms/step
+Epoch 24/40
+1521/1521 - 383s - loss: 2.0119 - dice: 0.8827 - fg_iou: 0.8158 - cls_acc: 0.9656 - val_loss: 10.6244 - val_dice: 4.4350e-10 - val_fg_iou: 4.4350e-10 - val_cls_acc: 0.9384 - lr: 3.0000e-04 - 383s/epoch - 252ms/step
+Epoch 25/40
+Best val_cls_acc: 0.979452
+1521/1521 - 376s - loss: 1.9934 - dice: 0.8808 - fg_iou: 0.8144 - cls_acc: 0.9653 - val_loss: 8.7630 - val_dice: 4.4350e-10 - val_fg_iou: 4.4350e-10 - val_cls_acc: 0.9795 - lr: 3.0000e-04 - 376s/epoch - 248ms/step
+Epoch 26/40
+1521/1521 - 380s - loss: 1.9940 - dice: 0.8864 - fg_iou: 0.8207 - cls_acc: 0.9693 - val_loss: 8.2271 - val_dice: 4.4350e-10 - val_fg_iou: 4.4350e-10 - val_cls_acc: 0.9726 - lr: 3.0000e-04 - 380s/epoch - 250ms/step
+Epoch 27/40
+1521/1521 - 381s - loss: 1.8979 - dice: 0.8879 - fg_iou: 0.8221 - cls_acc: 0.9727 - val_loss: 8.9073 - val_dice: 4.4350e-10 - val_fg_iou: 4.4350e-10 - val_cls_acc: 0.9575 - lr: 3.0000e-04 - 381s/epoch - 251ms/step
+Epoch 28/40
+Best val_dice: 0.641169
+Best val_cls_acc: 0.980822
+1521/1521 - 386s - loss: 1.9185 - dice: 0.8880 - fg_iou: 0.8229 - cls_acc: 0.9704 - val_loss: 4.1327 - val_dice: 0.6412 - val_fg_iou: 0.5882 - val_cls_acc: 0.9808 - lr: 3.0000e-04 - 386s/epoch - 254ms/step
+Epoch 29/40
+1521/1521 - 382s - loss: 1.8194 - dice: 0.8893 - fg_iou: 0.8239 - cls_acc: 0.9776 - val_loss: 4.3173 - val_dice: 0.6145 - val_fg_iou: 0.5631 - val_cls_acc: 0.9685 - lr: 3.0000e-04 - 382s/epoch - 251ms/step
+Epoch 30/40
+1521/1521 - 383s - loss: 1.8258 - dice: 0.8921 - fg_iou: 0.8278 - cls_acc: 0.9735 - val_loss: 6.5369 - val_dice: 0.2926 - val_fg_iou: 0.2654 - val_cls_acc: 0.9438 - lr: 3.0000e-04 - 383s/epoch - 252ms/step
+Epoch 31/40
+1521/1521 - 382s - loss: 1.8339 - dice: 0.8970 - fg_iou: 0.8325 - cls_acc: 0.9706 - val_loss: 8.9740 - val_dice: 0.0010 - val_fg_iou: 7.2744e-04 - val_cls_acc: 0.9507 - lr: 3.0000e-04 - 382s/epoch - 251ms/step
+Epoch 32/40
+1521/1521 - 383s - loss: 1.7781 - dice: 0.8986 - fg_iou: 0.8346 - cls_acc: 0.9773 - val_loss: 8.2102 - val_dice: 4.4350e-10 - val_fg_iou: 4.4350e-10 - val_cls_acc: 0.9726 - lr: 3.0000e-04 - 383s/epoch - 252ms/step
+Epoch 33/40
+1521/1521 - 385s - loss: 1.8300 - dice: 0.9000 - fg_iou: 0.8363 - cls_acc: 0.9706 - val_loss: 9.7775 - val_dice: 4.4350e-10 - val_fg_iou: 4.4350e-10 - val_cls_acc: 0.9329 - lr: 3.0000e-04 - 385s/epoch - 253ms/step
+Epoch 34/40
+1521/1521 - 382s - loss: 1.7579 - dice: 0.9014 - fg_iou: 0.8386 - cls_acc: 0.9770 - val_loss: 13.8143 - val_dice: 4.4350e-10 - val_fg_iou: 4.4350e-10 - val_cls_acc: 0.8521 - lr: 3.0000e-04 - 382s/epoch - 251ms/step
+Epoch 35/40
+1521/1521 - 383s - loss: 1.7726 - dice: 0.9030 - fg_iou: 0.8401 - cls_acc: 0.9744 - val_loss: 8.8567 - val_dice: 4.4350e-10 - val_fg_iou: 4.4350e-10 - val_cls_acc: 0.9534 - lr: 3.0000e-04 - 383s/epoch - 252ms/step
+Epoch 36/40
+1521/1521 - 382s - loss: 1.6867 - dice: 0.9010 - fg_iou: 0.8384 - cls_acc: 0.9806 - val_loss: 8.2216 - val_dice: 0.0636 - val_fg_iou: 0.0570 - val_cls_acc: 0.9781 - lr: 3.0000e-04 - 382s/epoch - 251ms/step
+Epoch 37/40
+1521/1521 - 379s - loss: 1.7693 - dice: 0.9007 - fg_iou: 0.8388 - cls_acc: 0.9742 - val_loss: 8.7246 - val_dice: 4.4350e-10 - val_fg_iou: 4.4350e-10 - val_cls_acc: 0.9589 - lr: 3.0000e-04 - 379s/epoch - 249ms/step
+Epoch 38/40
+1521/1521 - 376s - loss: 1.7233 - dice: 0.9033 - fg_iou: 0.8415 - cls_acc: 0.9763 - val_loss: 9.3689 - val_dice: 4.4350e-10 - val_fg_iou: 4.4350e-10 - val_cls_acc: 0.9548 - lr: 3.0000e-04 - 376s/epoch - 247ms/step
+Epoch 39/40
+1521/1521 - 380s - loss: 1.6871 - dice: 0.9072 - fg_iou: 0.8455 - cls_acc: 0.9762 - val_loss: 9.0490 - val_dice: 4.4350e-10 - val_fg_iou: 4.4350e-10 - val_cls_acc: 0.9397 - lr: 3.0000e-04 - 380s/epoch - 250ms/step
+Epoch 40/40
+1521/1521 - 380s - loss: 1.6601 - dice: 0.9063 - fg_iou: 0.8443 - cls_acc: 0.9791 - val_loss: 10.2485 - val_dice: 0.0034 - val_fg_iou: 0.0034 - val_cls_acc: 0.9288 - lr: 3.0000e-04 - 380s/epoch - 250ms/step
+Phase 2 trainable seg encoder 416 cls encoder 416 active model params 67944465
+Epoch 41/95
+2026-11-29 21:03:56.402128: E tensorflow/core/grappler/optimizers/meta_optimizer.cc:961] layout failed: INVALID_ARGUMENT: Size of values 0 does not match size of permutation 4 @ fanin shape intrainer/inner/enc_cls/block1b_drop/dropout/SelectV2-2-TransposeNHWCToNCHW-LayoutOptimizer
+Best val_dice: 0.850670
+1521/1521 - 557s - loss: 1.5018 - dice: 0.9126 - fg_iou: 0.8537 - cls_acc: 0.9864 - val_loss: 74.9167 - val_dice: 0.8507 - val_fg_iou: 0.7832 - val_cls_acc: 0.9164 - lr: 3.0000e-05 - 557s/epoch - 366ms/step
+Epoch 42/95
+1521/1521 - 376s - loss: 1.4147 - dice: 0.9169 - fg_iou: 0.8596 - cls_acc: 0.9895 - val_loss: 67.5085 - val_dice: 0.8201 - val_fg_iou: 0.7535 - val_cls_acc: 0.8945 - lr: 3.0000e-05 - 376s/epoch - 247ms/step
+Epoch 43/95
+1521/1521 - 374s - loss: 1.4441 - dice: 0.9185 - fg_iou: 0.8614 - cls_acc: 0.9887 - val_loss: 121.7558 - val_dice: 0.8351 - val_fg_iou: 0.7671 - val_cls_acc: 0.9164 - lr: 3.0000e-05 - 374s/epoch - 246ms/step
+Epoch 44/95
+1521/1521 - 383s - loss: 1.3500 - dice: 0.9225 - fg_iou: 0.8663 - cls_acc: 0.9918 - val_loss: 105.7252 - val_dice: 0.8400 - val_fg_iou: 0.7726 - val_cls_acc: 0.9274 - lr: 3.0000e-05 - 383s/epoch - 252ms/step
+Epoch 45/95
+Best val_dice: 0.858343
+1521/1521 - 379s - loss: 1.3037 - dice: 0.9238 - fg_iou: 0.8685 - cls_acc: 0.9949 - val_loss: 74.9290 - val_dice: 0.8583 - val_fg_iou: 0.7904 - val_cls_acc: 0.9425 - lr: 3.0000e-05 - 379s/epoch - 249ms/step
+Epoch 46/95
+1521/1521 - 374s - loss: 1.3196 - dice: 0.9240 - fg_iou: 0.8685 - cls_acc: 0.9944 - val_loss: 73.7848 - val_dice: 0.8561 - val_fg_iou: 0.7885 - val_cls_acc: 0.9521 - lr: 3.0000e-05 - 374s/epoch - 246ms/step
+Epoch 47/95
+1521/1521 - 375s - loss: 1.3344 - dice: 0.9262 - fg_iou: 0.8713 - cls_acc: 0.9924 - val_loss: 93.8627 - val_dice: 0.8479 - val_fg_iou: 0.7800 - val_cls_acc: 0.9315 - lr: 3.0000e-05 - 375s/epoch - 247ms/step
+Epoch 48/95
+1521/1521 - 373s - loss: 1.3406 - dice: 0.9267 - fg_iou: 0.8720 - cls_acc: 0.9919 - val_loss: 51.7189 - val_dice: 0.7720 - val_fg_iou: 0.7101 - val_cls_acc: 0.9521 - lr: 3.0000e-05 - 373s/epoch - 245ms/step
+Epoch 49/95
+Best val_dice: 0.859691
+1521/1521 - 380s - loss: 1.2964 - dice: 0.9278 - fg_iou: 0.8733 - cls_acc: 0.9942 - val_loss: 25.2803 - val_dice: 0.8597 - val_fg_iou: 0.7920 - val_cls_acc: 0.9740 - lr: 3.0000e-05 - 380s/epoch - 250ms/step
+Epoch 50/95
+1521/1521 - 375s - loss: 1.3118 - dice: 0.9287 - fg_iou: 0.8745 - cls_acc: 0.9928 - val_loss: 81.1297 - val_dice: 0.8561 - val_fg_iou: 0.7869 - val_cls_acc: 0.9466 - lr: 3.0000e-05 - 375s/epoch - 246ms/step
+Epoch 51/95
+1521/1521 - 374s - loss: 1.3487 - dice: 0.9278 - fg_iou: 0.8738 - cls_acc: 0.9908 - val_loss: 11.7070 - val_dice: 0.8448 - val_fg_iou: 0.7776 - val_cls_acc: 0.9616 - lr: 3.0000e-05 - 374s/epoch - 246ms/step
+Epoch 52/95
+Best val_dice: 0.859702
+1521/1521 - 380s - loss: 1.2909 - dice: 0.9293 - fg_iou: 0.8752 - cls_acc: 0.9941 - val_loss: 48.9582 - val_dice: 0.8597 - val_fg_iou: 0.7916 - val_cls_acc: 0.9603 - lr: 3.0000e-05 - 380s/epoch - 250ms/step
+Epoch 53/95
+1521/1521 - 375s - loss: 1.3286 - dice: 0.9296 - fg_iou: 0.8761 - cls_acc: 0.9934 - val_loss: 11.1536 - val_dice: 0.8561 - val_fg_iou: 0.7890 - val_cls_acc: 0.9370 - lr: 3.0000e-05 - 375s/epoch - 247ms/step
+Epoch 54/95
+Best val_dice: 0.860006
+1521/1521 - 379s - loss: 1.3166 - dice: 0.9301 - fg_iou: 0.8767 - cls_acc: 0.9918 - val_loss: 90.4566 - val_dice: 0.8600 - val_fg_iou: 0.7932 - val_cls_acc: 0.9329 - lr: 3.0000e-05 - 379s/epoch - 249ms/step
+Epoch 55/95
+1521/1521 - 377s - loss: 1.2821 - dice: 0.9312 - fg_iou: 0.8784 - cls_acc: 0.9942 - val_loss: 65.3027 - val_dice: 0.7706 - val_fg_iou: 0.7107 - val_cls_acc: 0.9479 - lr: 3.0000e-05 - 377s/epoch - 248ms/step
+Epoch 56/95
+1521/1521 - 372s - loss: 1.2863 - dice: 0.9306 - fg_iou: 0.8778 - cls_acc: 0.9946 - val_loss: 5.5359 - val_dice: 0.8557 - val_fg_iou: 0.7874 - val_cls_acc: 0.9671 - lr: 3.0000e-05 - 372s/epoch - 245ms/step
+Epoch 57/95
+1521/1521 - 373s - loss: 1.2359 - dice: 0.9307 - fg_iou: 0.8780 - cls_acc: 0.9967 - val_loss: 47.3081 - val_dice: 0.8491 - val_fg_iou: 0.7808 - val_cls_acc: 0.9521 - lr: 3.0000e-05 - 373s/epoch - 246ms/step
+Epoch 58/95
+1521/1521 - 383s - loss: 1.2369 - dice: 0.9309 - fg_iou: 0.8786 - cls_acc: 0.9962 - val_loss: 12.3402 - val_dice: 0.8559 - val_fg_iou: 0.7879 - val_cls_acc: 0.9740 - lr: 3.0000e-05 - 383s/epoch - 252ms/step
+Epoch 59/95
+1521/1521 - 377s - loss: 1.2386 - dice: 0.9319 - fg_iou: 0.8798 - cls_acc: 0.9952 - val_loss: 16.6531 - val_dice: 0.8508 - val_fg_iou: 0.7840 - val_cls_acc: 0.9671 - lr: 3.0000e-05 - 377s/epoch - 248ms/step
+Epoch 60/95
+Best val_dice: 0.867382
+1521/1521 - 379s - loss: 1.2283 - dice: 0.9324 - fg_iou: 0.8804 - cls_acc: 0.9962 - val_loss: 10.2458 - val_dice: 0.8674 - val_fg_iou: 0.7997 - val_cls_acc: 0.9795 - lr: 3.0000e-05 - 379s/epoch - 249ms/step
+Epoch 61/95
+1521/1521 - 378s - loss: 1.2603 - dice: 0.9332 - fg_iou: 0.8813 - cls_acc: 0.9944 - val_loss: 7.3784 - val_dice: 0.8588 - val_fg_iou: 0.7911 - val_cls_acc: 0.9753 - lr: 3.0000e-05 - 378s/epoch - 248ms/step
+Epoch 62/95
+Best val_cls_acc: 0.982192
+1521/1521 - 381s - loss: 1.2353 - dice: 0.9336 - fg_iou: 0.8821 - cls_acc: 0.9954 - val_loss: 7.0623 - val_dice: 0.8607 - val_fg_iou: 0.7933 - val_cls_acc: 0.9822 - lr: 3.0000e-05 - 381s/epoch - 251ms/step
+Epoch 63/95
+1521/1521 - 381s - loss: 1.2744 - dice: 0.9337 - fg_iou: 0.8823 - cls_acc: 0.9934 - val_loss: 9.9707 - val_dice: 0.8579 - val_fg_iou: 0.7902 - val_cls_acc: 0.9808 - lr: 3.0000e-05 - 381s/epoch - 251ms/step
+Epoch 64/95
+1521/1521 - 372s - loss: 1.2339 - dice: 0.9332 - fg_iou: 0.8820 - cls_acc: 0.9957 - val_loss: 13.3599 - val_dice: 0.8588 - val_fg_iou: 0.7894 - val_cls_acc: 0.9795 - lr: 3.0000e-05 - 372s/epoch - 245ms/step
+Epoch 65/95
+1521/1521 - 373s - loss: 1.2274 - dice: 0.9340 - fg_iou: 0.8829 - cls_acc: 0.9954 - val_loss: 19.2502 - val_dice: 0.8561 - val_fg_iou: 0.7881 - val_cls_acc: 0.9781 - lr: 3.0000e-05 - 373s/epoch - 245ms/step
+Epoch 66/95
+1521/1521 - 387s - loss: 1.2530 - dice: 0.9350 - fg_iou: 0.8843 - cls_acc: 0.9949 - val_loss: 24.7327 - val_dice: 0.8601 - val_fg_iou: 0.7918 - val_cls_acc: 0.9726 - lr: 3.0000e-05 - 387s/epoch - 254ms/step
+Epoch 67/95
+1521/1521 - 378s - loss: 1.2351 - dice: 0.9339 - fg_iou: 0.8830 - cls_acc: 0.9952 - val_loss: 13.9724 - val_dice: 0.8602 - val_fg_iou: 0.7926 - val_cls_acc: 0.9767 - lr: 3.0000e-05 - 378s/epoch - 249ms/step
+Epoch 68/95
+1521/1521 - 374s - loss: 1.2130 - dice: 0.9344 - fg_iou: 0.8837 - cls_acc: 0.9969 - val_loss: 23.6237 - val_dice: 0.8463 - val_fg_iou: 0.7779 - val_cls_acc: 0.9644 - lr: 3.0000e-05 - 374s/epoch - 246ms/step
+Epoch 69/95
+1521/1521 - 385s - loss: 1.1883 - dice: 0.9360 - fg_iou: 0.8858 - cls_acc: 0.9975 - val_loss: 43.8958 - val_dice: 0.7702 - val_fg_iou: 0.7090 - val_cls_acc: 0.9603 - lr: 3.0000e-05 - 385s/epoch - 253ms/step
+Epoch 70/95
+1521/1521 - 385s - loss: 1.2053 - dice: 0.9355 - fg_iou: 0.8856 - cls_acc: 0.9962 - val_loss: 43.8133 - val_dice: 0.8580 - val_fg_iou: 0.7880 - val_cls_acc: 0.9548 - lr: 3.0000e-05 - 385s/epoch - 253ms/step
+Epoch 71/95
+1521/1521 - 386s - loss: 1.2124 - dice: 0.9353 - fg_iou: 0.8850 - cls_acc: 0.9965 - val_loss: 126.2239 - val_dice: 0.8669 - val_fg_iou: 0.7990 - val_cls_acc: 0.9178 - lr: 3.0000e-05 - 386s/epoch - 254ms/step
+Epoch 72/95
+1521/1521 - 389s - loss: 1.1818 - dice: 0.9362 - fg_iou: 0.8866 - cls_acc: 0.9970 - val_loss: 98.4605 - val_dice: 0.8597 - val_fg_iou: 0.7909 - val_cls_acc: 0.9315 - lr: 3.0000e-05 - 389s/epoch - 256ms/step
+Epoch 73/95
+1521/1521 - 394s - loss: 1.2381 - dice: 0.9360 - fg_iou: 0.8865 - cls_acc: 0.9931 - val_loss: 94.7962 - val_dice: 0.8539 - val_fg_iou: 0.7867 - val_cls_acc: 0.9425 - lr: 3.0000e-05 - 394s/epoch - 259ms/step
+Epoch 74/95
+1521/1521 - 390s - loss: 1.2138 - dice: 0.9371 - fg_iou: 0.8879 - cls_acc: 0.9946 - val_loss: 26.9378 - val_dice: 0.8628 - val_fg_iou: 0.7963 - val_cls_acc: 0.9726 - lr: 3.0000e-05 - 390s/epoch - 257ms/step
+Epoch 75/95
+1521/1521 - 388s - loss: 1.2055 - dice: 0.9373 - fg_iou: 0.8883 - cls_acc: 0.9949 - val_loss: 67.9951 - val_dice: 0.8631 - val_fg_iou: 0.7964 - val_cls_acc: 0.9479 - lr: 3.0000e-05 - 388s/epoch - 255ms/step
+Epoch 76/95
+1521/1521 - 378s - loss: 1.1680 - dice: 0.9366 - fg_iou: 0.8877 - cls_acc: 0.9972 - val_loss: 31.6060 - val_dice: 0.8617 - val_fg_iou: 0.7937 - val_cls_acc: 0.9699 - lr: 3.0000e-05 - 378s/epoch - 248ms/step
+Epoch 77/95
+1521/1521 - 366s - loss: 1.2061 - dice: 0.9367 - fg_iou: 0.8880 - cls_acc: 0.9947 - val_loss: 29.4924 - val_dice: 0.8621 - val_fg_iou: 0.7957 - val_cls_acc: 0.9685 - lr: 3.0000e-05 - 366s/epoch - 240ms/step
+Epoch 78/95
+1521/1521 - 364s - loss: 1.2059 - dice: 0.9370 - fg_iou: 0.8884 - cls_acc: 0.9949 - val_loss: 12.5686 - val_dice: 0.8600 - val_fg_iou: 0.7918 - val_cls_acc: 0.9685 - lr: 3.0000e-05 - 364s/epoch - 239ms/step
+Epoch 79/95
+1521/1521 - 364s - loss: 1.1735 - dice: 0.9380 - fg_iou: 0.8895 - cls_acc: 0.9970 - val_loss: 31.3702 - val_dice: 0.8609 - val_fg_iou: 0.7931 - val_cls_acc: 0.9658 - lr: 3.0000e-05 - 364s/epoch - 239ms/step
+Epoch 80/95
+1521/1521 - 365s - loss: 1.1471 - dice: 0.9386 - fg_iou: 0.8902 - cls_acc: 0.9975 - val_loss: 13.1437 - val_dice: 0.8640 - val_fg_iou: 0.7969 - val_cls_acc: 0.9753 - lr: 3.0000e-05 - 365s/epoch - 240ms/step
+Epoch 81/95
+1521/1521 - 366s - loss: 1.2351 - dice: 0.9359 - fg_iou: 0.8865 - cls_acc: 0.9944 - val_loss: 18.1646 - val_dice: 0.8517 - val_fg_iou: 0.7830 - val_cls_acc: 0.9740 - lr: 3.0000e-05 - 366s/epoch - 241ms/step
+Epoch 82/95
+1521/1521 - 365s - loss: 1.1893 - dice: 0.9366 - fg_iou: 0.8876 - cls_acc: 0.9964 - val_loss: 21.7999 - val_dice: 0.8597 - val_fg_iou: 0.7926 - val_cls_acc: 0.9726 - lr: 3.0000e-05 - 365s/epoch - 240ms/step
+Epoch 83/95
+1521/1521 - 366s - loss: 1.1896 - dice: 0.9369 - fg_iou: 0.8875 - cls_acc: 0.9956 - val_loss: 47.0897 - val_dice: 0.8422 - val_fg_iou: 0.7762 - val_cls_acc: 0.9630 - lr: 3.0000e-05 - 366s/epoch - 241ms/step
+Epoch 84/95
+1521/1521 - 364s - loss: 1.1836 - dice: 0.9374 - fg_iou: 0.8885 - cls_acc: 0.9969 - val_loss: 45.1469 - val_dice: 0.6485 - val_fg_iou: 0.5976 - val_cls_acc: 0.9575 - lr: 3.0000e-05 - 364s/epoch - 239ms/step
+Epoch 85/95
+1521/1521 - 364s - loss: 1.2204 - dice: 0.9370 - fg_iou: 0.8881 - cls_acc: 0.9942 - val_loss: 39.7935 - val_dice: 0.8457 - val_fg_iou: 0.7790 - val_cls_acc: 0.9562 - lr: 3.0000e-05 - 364s/epoch - 239ms/step
+Epoch 86/95
+1521/1521 - 364s - loss: 1.2120 - dice: 0.9376 - fg_iou: 0.8889 - cls_acc: 0.9949 - val_loss: 23.7558 - val_dice: 0.8443 - val_fg_iou: 0.7773 - val_cls_acc: 0.9685 - lr: 3.0000e-05 - 364s/epoch - 239ms/step
+Epoch 87/95
+1521/1521 - 370s - loss: 1.1877 - dice: 0.9380 - fg_iou: 0.8893 - cls_acc: 0.9965 - val_loss: 17.9905 - val_dice: 0.8588 - val_fg_iou: 0.7915 - val_cls_acc: 0.9699 - lr: 3.0000e-05 - 370s/epoch - 244ms/step
+Epoch 88/95
+1521/1521 - 365s - loss: 1.1972 - dice: 0.9381 - fg_iou: 0.8899 - cls_acc: 0.9956 - val_loss: 29.6761 - val_dice: 0.8625 - val_fg_iou: 0.7963 - val_cls_acc: 0.9699 - lr: 3.0000e-05 - 365s/epoch - 240ms/step
+Epoch 89/95
+1521/1521 - 364s - loss: 1.1418 - dice: 0.9377 - fg_iou: 0.8892 - cls_acc: 0.9980 - val_loss: 22.7264 - val_dice: 0.8380 - val_fg_iou: 0.7713 - val_cls_acc: 0.9685 - lr: 3.0000e-05 - 364s/epoch - 239ms/step
+Epoch 90/95
+1521/1521 - 367s - loss: 1.2010 - dice: 0.9381 - fg_iou: 0.8899 - cls_acc: 0.9946 - val_loss: 68.6589 - val_dice: 0.8541 - val_fg_iou: 0.7877 - val_cls_acc: 0.9562 - lr: 3.0000e-05 - 367s/epoch - 241ms/step
+Epoch 91/95
+1521/1521 - 364s - loss: 1.1507 - dice: 0.9380 - fg_iou: 0.8897 - cls_acc: 0.9975 - val_loss: 36.6251 - val_dice: 0.8632 - val_fg_iou: 0.7967 - val_cls_acc: 0.9616 - lr: 3.0000e-05 - 364s/epoch - 239ms/step
+Epoch 92/95
+1521/1521 - 365s - loss: 1.1806 - dice: 0.9380 - fg_iou: 0.8898 - cls_acc: 0.9961 - val_loss: 38.4718 - val_dice: 0.8598 - val_fg_iou: 0.7932 - val_cls_acc: 0.9589 - lr: 3.0000e-05 - 365s/epoch - 240ms/step
+Epoch 93/95
+1521/1521 - 369s - loss: 1.1823 - dice: 0.9386 - fg_iou: 0.8905 - cls_acc: 0.9949 - val_loss: 18.5269 - val_dice: 0.3956 - val_fg_iou: 0.3581 - val_cls_acc: 0.9726 - lr: 3.0000e-05 - 369s/epoch - 242ms/step
+Epoch 94/95
+1521/1521 - 363s - loss: 1.1489 - dice: 0.9392 - fg_iou: 0.8916 - cls_acc: 0.9974 - val_loss: 25.6758 - val_dice: 0.8617 - val_fg_iou: 0.7946 - val_cls_acc: 0.9712 - lr: 3.0000e-05 - 363s/epoch - 239ms/step
+Epoch 95/95
+1521/1521 - 365s - loss: 1.1684 - dice: 0.9392 - fg_iou: 0.8918 - cls_acc: 0.9962 - val_loss: 24.8628 - val_dice: 0.8590 - val_fg_iou: 0.7915 - val_cls_acc: 0.9630 - lr: 3.0000e-05 - 365s/epoch - 240ms/step
+Phase 3 trainable seg encoder 416 cls encoder 416 active model params 67944465
+Epoch 96/185
+2026-11-30 02:50:11.899620: E tensorflow/core/grappler/optimizers/meta_optimizer.cc:961] layout failed: INVALID_ARGUMENT: Size of values 0 does not match size of permutation 4 @ fanin shape intrainer/inner/enc_cls/block1b_drop/dropout/SelectV2-2-TransposeNHWCToNCHW-LayoutOptimizer
+1521/1521 - 524s - loss: 1.1488 - dice: 0.9397 - fg_iou: 0.8921 - cls_acc: 0.9974 - val_loss: 21.3264 - val_dice: 0.8582 - val_fg_iou: 0.7913 - val_cls_acc: 0.9685 - lr: 1.7333e-05 - 524s/epoch - 344ms/step
+Epoch 97/185
+1521/1521 - 364s - loss: 1.1426 - dice: 0.9393 - fg_iou: 0.8919 - cls_acc: 0.9979 - val_loss: 127.9474 - val_dice: 0.8350 - val_fg_iou: 0.7685 - val_cls_acc: 0.9151 - lr: 3.3667e-05 - 364s/epoch - 239ms/step
+Epoch 98/185
+1521/1521 - 364s - loss: 1.1963 - dice: 0.9380 - fg_iou: 0.8902 - cls_acc: 0.9939 - val_loss: 6.5782 - val_dice: 0.6800 - val_fg_iou: 0.6263 - val_cls_acc: 0.9740 - lr: 5.0000e-05 - 364s/epoch - 239ms/step
+Epoch 99/185
+1521/1521 - 367s - loss: 1.1353 - dice: 0.9398 - fg_iou: 0.8926 - cls_acc: 0.9975 - val_loss: 26.9777 - val_dice: 0.8054 - val_fg_iou: 0.7376 - val_cls_acc: 0.9329 - lr: 5.0000e-05 - 367s/epoch - 241ms/step
+Epoch 100/185
+1521/1521 - 363s - loss: 1.1172 - dice: 0.9411 - fg_iou: 0.8943 - cls_acc: 0.9982 - val_loss: 105.9768 - val_dice: 0.8307 - val_fg_iou: 0.7626 - val_cls_acc: 0.9110 - lr: 4.9984e-05 - 363s/epoch - 239ms/step
+Epoch 101/185
+1521/1521 - 363s - loss: 1.1588 - dice: 0.9396 - fg_iou: 0.8927 - cls_acc: 0.9962 - val_loss: 7.2100 - val_dice: 0.8216 - val_fg_iou: 0.7548 - val_cls_acc: 0.9466 - lr: 4.9935e-05 - 363s/epoch - 239ms/step
+Epoch 102/185
+1521/1521 - 363s - loss: 1.1553 - dice: 0.9412 - fg_iou: 0.8944 - cls_acc: 0.9954 - val_loss: 6.4381 - val_dice: 0.8137 - val_fg_iou: 0.7450 - val_cls_acc: 0.9699 - lr: 4.9853e-05 - 363s/epoch - 239ms/step
+Epoch 103/185
+1521/1521 - 363s - loss: 1.1619 - dice: 0.9404 - fg_iou: 0.8935 - cls_acc: 0.9964 - val_loss: 9.4584 - val_dice: 0.0652 - val_fg_iou: 0.0524 - val_cls_acc: 0.9781 - lr: 4.9739e-05 - 363s/epoch - 239ms/step
+Epoch 104/185
+1521/1521 - 366s - loss: 1.1225 - dice: 0.9407 - fg_iou: 0.8940 - cls_acc: 0.9979 - val_loss: 8.1716 - val_dice: 0.1575 - val_fg_iou: 0.1434 - val_cls_acc: 0.9753 - lr: 4.9592e-05 - 366s/epoch - 241ms/step
+Epoch 105/185
+1521/1521 - 364s - loss: 1.1489 - dice: 0.9417 - fg_iou: 0.8952 - cls_acc: 0.9947 - val_loss: 5.4978 - val_dice: 0.8538 - val_fg_iou: 0.7860 - val_cls_acc: 0.9795 - lr: 4.9414e-05 - 364s/epoch - 240ms/step
+Epoch 106/185
+1521/1521 - 365s - loss: 1.2062 - dice: 0.9404 - fg_iou: 0.8940 - cls_acc: 0.9936 - val_loss: 6.2579 - val_dice: 0.8361 - val_fg_iou: 0.7702 - val_cls_acc: 0.9726 - lr: 4.9203e-05 - 365s/epoch - 240ms/step
+Epoch 107/185
+1521/1521 - 363s - loss: 1.1331 - dice: 0.9417 - fg_iou: 0.8953 - cls_acc: 0.9964 - val_loss: 10.1559 - val_dice: 0.8567 - val_fg_iou: 0.7889 - val_cls_acc: 0.9781 - lr: 4.8961e-05 - 363s/epoch - 239ms/step
+Epoch 108/185
+1521/1521 - 362s - loss: 1.1594 - dice: 0.9418 - fg_iou: 0.8956 - cls_acc: 0.9946 - val_loss: 29.7328 - val_dice: 0.5763 - val_fg_iou: 0.5309 - val_cls_acc: 0.9644 - lr: 4.8688e-05 - 362s/epoch - 238ms/step
+Epoch 109/185
+1521/1521 - 366s - loss: 1.1689 - dice: 0.9423 - fg_iou: 0.8963 - cls_acc: 0.9946 - val_loss: 30.5906 - val_dice: 0.8427 - val_fg_iou: 0.7749 - val_cls_acc: 0.9699 - lr: 4.8383e-05 - 366s/epoch - 241ms/step
+Epoch 110/185
+1521/1521 - 363s - loss: 1.1664 - dice: 0.9423 - fg_iou: 0.8964 - cls_acc: 0.9956 - val_loss: 16.0303 - val_dice: 0.8263 - val_fg_iou: 0.7586 - val_cls_acc: 0.9781 - lr: 4.8048e-05 - 363s/epoch - 239ms/step
+Epoch 111/185
+1521/1521 - 365s - loss: 1.1460 - dice: 0.9420 - fg_iou: 0.8961 - cls_acc: 0.9956 - val_loss: 5.2596 - val_dice: 0.7314 - val_fg_iou: 0.6710 - val_cls_acc: 0.9753 - lr: 4.7683e-05 - 365s/epoch - 240ms/step
+Epoch 112/185
+1521/1521 - 363s - loss: 1.1272 - dice: 0.9420 - fg_iou: 0.8963 - cls_acc: 0.9961 - val_loss: 21.0050 - val_dice: 0.8130 - val_fg_iou: 0.7464 - val_cls_acc: 0.9726 - lr: 4.7289e-05 - 363s/epoch - 239ms/step
+Epoch 113/185
+1521/1521 - 363s - loss: 1.1050 - dice: 0.9425 - fg_iou: 0.8970 - cls_acc: 0.9977 - val_loss: 21.8591 - val_dice: 0.2730 - val_fg_iou: 0.2468 - val_cls_acc: 0.9726 - lr: 4.6865e-05 - 363s/epoch - 239ms/step
+Epoch 114/185
+1521/1521 - 363s - loss: 1.1060 - dice: 0.9429 - fg_iou: 0.8976 - cls_acc: 0.9974 - val_loss: 38.3030 - val_dice: 0.8426 - val_fg_iou: 0.7760 - val_cls_acc: 0.9685 - lr: 4.6413e-05 - 363s/epoch - 239ms/step
+Epoch 115/185
+1521/1521 - 362s - loss: 1.1021 - dice: 0.9430 - fg_iou: 0.8978 - cls_acc: 0.9974 - val_loss: 5.1318 - val_dice: 0.8670 - val_fg_iou: 0.8003 - val_cls_acc: 0.9767 - lr: 4.5933e-05 - 362s/epoch - 238ms/step
+Epoch 116/185
+1521/1521 - 363s - loss: 1.1335 - dice: 0.9435 - fg_iou: 0.8985 - cls_acc: 0.9969 - val_loss: 10.2471 - val_dice: 0.8204 - val_fg_iou: 0.7532 - val_cls_acc: 0.9795 - lr: 4.5426e-05 - 363s/epoch - 239ms/step
+Epoch 117/185
+1521/1521 - 363s - loss: 1.1294 - dice: 0.9443 - fg_iou: 0.8995 - cls_acc: 0.9957 - val_loss: 10.1484 - val_dice: 0.8501 - val_fg_iou: 0.7832 - val_cls_acc: 0.9712 - lr: 4.4892e-05 - 363s/epoch - 239ms/step
+Epoch 118/185
+1521/1521 - 369s - loss: 1.1426 - dice: 0.9439 - fg_iou: 0.8992 - cls_acc: 0.9949 - val_loss: 9.2150 - val_dice: 0.8545 - val_fg_iou: 0.7869 - val_cls_acc: 0.9767 - lr: 4.4332e-05 - 369s/epoch - 242ms/step
+Epoch 119/185
+1521/1521 - 361s - loss: 1.1135 - dice: 0.9445 - fg_iou: 0.9000 - cls_acc: 0.9965 - val_loss: 9.9690 - val_dice: 0.8398 - val_fg_iou: 0.7729 - val_cls_acc: 0.9781 - lr: 4.3747e-05 - 361s/epoch - 237ms/step
+Epoch 120/185
+1521/1521 - 363s - loss: 1.1161 - dice: 0.9442 - fg_iou: 0.8995 - cls_acc: 0.9962 - val_loss: 3.7556 - val_dice: 0.8500 - val_fg_iou: 0.7824 - val_cls_acc: 0.9781 - lr: 4.3138e-05 - 363s/epoch - 239ms/step
+Epoch 121/185
+1521/1521 - 363s - loss: 1.1250 - dice: 0.9447 - fg_iou: 0.9003 - cls_acc: 0.9961 - val_loss: 3.0248 - val_dice: 0.8448 - val_fg_iou: 0.7770 - val_cls_acc: 0.9795 - lr: 4.2505e-05 - 363s/epoch - 239ms/step
+Epoch 122/185
+1521/1521 - 362s - loss: 1.1203 - dice: 0.9445 - fg_iou: 0.9002 - cls_acc: 0.9961 - val_loss: 3.1361 - val_dice: 0.8387 - val_fg_iou: 0.7716 - val_cls_acc: 0.9822 - lr: 4.1849e-05 - 362s/epoch - 238ms/step
+Epoch 123/185
+1521/1521 - 363s - loss: 1.1035 - dice: 0.9441 - fg_iou: 0.9000 - cls_acc: 0.9970 - val_loss: 3.4676 - val_dice: 0.8624 - val_fg_iou: 0.7949 - val_cls_acc: 0.9808 - lr: 4.1172e-05 - 363s/epoch - 239ms/step
+Epoch 124/185
+Best val_cls_acc: 0.984932
+1521/1521 - 368s - loss: 1.0865 - dice: 0.9451 - fg_iou: 0.9012 - cls_acc: 0.9984 - val_loss: 3.6991 - val_dice: 0.6948 - val_fg_iou: 0.6390 - val_cls_acc: 0.9849 - lr: 4.0474e-05 - 368s/epoch - 242ms/step
+Epoch 125/185
+1521/1521 - 364s - loss: 1.0902 - dice: 0.9457 - fg_iou: 0.9020 - cls_acc: 0.9974 - val_loss: 3.9729 - val_dice: 0.8450 - val_fg_iou: 0.7770 - val_cls_acc: 0.9767 - lr: 3.9756e-05 - 364s/epoch - 239ms/step
+Epoch 126/185
+1521/1521 - 364s - loss: 1.0994 - dice: 0.9454 - fg_iou: 0.9017 - cls_acc: 0.9980 - val_loss: 3.4497 - val_dice: 0.8606 - val_fg_iou: 0.7932 - val_cls_acc: 0.9822 - lr: 3.9018e-05 - 364s/epoch - 239ms/step
+Epoch 127/185
+1521/1521 - 365s - loss: 1.0786 - dice: 0.9459 - fg_iou: 0.9023 - cls_acc: 0.9977 - val_loss: 4.4233 - val_dice: 0.8620 - val_fg_iou: 0.7958 - val_cls_acc: 0.9712 - lr: 3.8263e-05 - 365s/epoch - 240ms/step
+Epoch 128/185
+1521/1521 - 365s - loss: 1.1369 - dice: 0.9455 - fg_iou: 0.9020 - cls_acc: 0.9954 - val_loss: 4.4737 - val_dice: 0.7902 - val_fg_iou: 0.7238 - val_cls_acc: 0.9795 - lr: 3.7491e-05 - 365s/epoch - 240ms/step
+Epoch 129/185
+Best val_dice: 0.868799
+1521/1521 - 366s - loss: 1.0989 - dice: 0.9472 - fg_iou: 0.9041 - cls_acc: 0.9965 - val_loss: 5.5616 - val_dice: 0.8688 - val_fg_iou: 0.8023 - val_cls_acc: 0.9767 - lr: 3.6702e-05 - 366s/epoch - 241ms/step
+Epoch 130/185
+1521/1521 - 365s - loss: 1.1034 - dice: 0.9462 - fg_iou: 0.9030 - cls_acc: 0.9959 - val_loss: 2.9061 - val_dice: 0.8586 - val_fg_iou: 0.7908 - val_cls_acc: 0.9795 - lr: 3.5899e-05 - 365s/epoch - 240ms/step
+Epoch 131/185
+1521/1521 - 364s - loss: 1.0675 - dice: 0.9457 - fg_iou: 0.9026 - cls_acc: 0.9974 - val_loss: 3.5890 - val_dice: 0.8522 - val_fg_iou: 0.7839 - val_cls_acc: 0.9781 - lr: 3.5082e-05 - 364s/epoch - 239ms/step
+Epoch 132/185
+1521/1521 - 367s - loss: 1.0964 - dice: 0.9462 - fg_iou: 0.9032 - cls_acc: 0.9962 - val_loss: 3.0684 - val_dice: 0.8681 - val_fg_iou: 0.8008 - val_cls_acc: 0.9740 - lr: 3.4252e-05 - 367s/epoch - 241ms/step
+Epoch 133/185
+1521/1521 - 365s - loss: 1.0930 - dice: 0.9464 - fg_iou: 0.9037 - cls_acc: 0.9965 - val_loss: 4.8145 - val_dice: 0.8579 - val_fg_iou: 0.7902 - val_cls_acc: 0.9630 - lr: 3.3411e-05 - 365s/epoch - 240ms/step
+Epoch 134/185
+1521/1521 - 366s - loss: 1.0787 - dice: 0.9463 - fg_iou: 0.9036 - cls_acc: 0.9974 - val_loss: 3.6163 - val_dice: 0.8633 - val_fg_iou: 0.7961 - val_cls_acc: 0.9699 - lr: 3.2558e-05 - 366s/epoch - 241ms/step
+Epoch 135/185
+1521/1521 - 370s - loss: 1.0534 - dice: 0.9473 - fg_iou: 0.9047 - cls_acc: 0.9980 - val_loss: 3.1847 - val_dice: 0.8486 - val_fg_iou: 0.7814 - val_cls_acc: 0.9753 - lr: 3.1697e-05 - 370s/epoch - 244ms/step
+Epoch 136/185
+1521/1521 - 365s - loss: 1.1082 - dice: 0.9462 - fg_iou: 0.9032 - cls_acc: 0.9967 - val_loss: 2.7917 - val_dice: 0.8563 - val_fg_iou: 0.7884 - val_cls_acc: 0.9781 - lr: 3.0827e-05 - 365s/epoch - 240ms/step
+Epoch 137/185
+1521/1521 - 377s - loss: 1.0721 - dice: 0.9470 - fg_iou: 0.9041 - cls_acc: 0.9969 - val_loss: 2.5326 - val_dice: 0.8647 - val_fg_iou: 0.7976 - val_cls_acc: 0.9767 - lr: 2.9950e-05 - 377s/epoch - 248ms/step
+Epoch 138/185
+1521/1521 - 385s - loss: 1.0771 - dice: 0.9466 - fg_iou: 0.9036 - cls_acc: 0.9970 - val_loss: 4.4073 - val_dice: 0.5035 - val_fg_iou: 0.4624 - val_cls_acc: 0.9795 - lr: 2.9067e-05 - 385s/epoch - 253ms/step
+Epoch 139/185
+1521/1521 - 390s - loss: 1.0849 - dice: 0.9467 - fg_iou: 0.9041 - cls_acc: 0.9975 - val_loss: 2.6465 - val_dice: 0.8309 - val_fg_iou: 0.7640 - val_cls_acc: 0.9795 - lr: 2.8180e-05 - 390s/epoch - 256ms/step
+Epoch 140/185
+1521/1521 - 387s - loss: 1.0924 - dice: 0.9472 - fg_iou: 0.9044 - cls_acc: 0.9957 - val_loss: 2.5098 - val_dice: 0.8613 - val_fg_iou: 0.7939 - val_cls_acc: 0.9822 - lr: 2.7288e-05 - 387s/epoch - 255ms/step
+Epoch 141/185
+1521/1521 - 386s - loss: 1.0835 - dice: 0.9471 - fg_iou: 0.9044 - cls_acc: 0.9962 - val_loss: 2.5476 - val_dice: 0.8627 - val_fg_iou: 0.7960 - val_cls_acc: 0.9822 - lr: 2.6395e-05 - 386s/epoch - 254ms/step
+Epoch 142/185
+1521/1521 - 385s - loss: 1.0800 - dice: 0.9475 - fg_iou: 0.9049 - cls_acc: 0.9962 - val_loss: 2.9023 - val_dice: 0.7890 - val_fg_iou: 0.7262 - val_cls_acc: 0.9795 - lr: 2.5500e-05 - 385s/epoch - 253ms/step
+Epoch 143/185
+1521/1521 - 387s - loss: 1.0813 - dice: 0.9475 - fg_iou: 0.9050 - cls_acc: 0.9970 - val_loss: 2.6842 - val_dice: 0.8611 - val_fg_iou: 0.7944 - val_cls_acc: 0.9808 - lr: 2.4605e-05 - 387s/epoch - 254ms/step
+Epoch 144/185
+1521/1521 - 381s - loss: 1.0412 - dice: 0.9468 - fg_iou: 0.9042 - cls_acc: 0.9988 - val_loss: 3.0018 - val_dice: 0.8588 - val_fg_iou: 0.7926 - val_cls_acc: 0.9781 - lr: 2.3712e-05 - 381s/epoch - 251ms/step
+Epoch 145/185
+1521/1521 - 382s - loss: 1.0920 - dice: 0.9470 - fg_iou: 0.9048 - cls_acc: 0.9956 - val_loss: 2.8299 - val_dice: 0.8590 - val_fg_iou: 0.7927 - val_cls_acc: 0.9822 - lr: 2.2820e-05 - 382s/epoch - 251ms/step
+Epoch 146/185
+1521/1521 - 384s - loss: 1.0499 - dice: 0.9470 - fg_iou: 0.9048 - cls_acc: 0.9980 - val_loss: 2.6771 - val_dice: 0.8553 - val_fg_iou: 0.7888 - val_cls_acc: 0.9822 - lr: 2.1933e-05 - 384s/epoch - 253ms/step
+Epoch 147/185
+1521/1521 - 381s - loss: 1.0841 - dice: 0.9475 - fg_iou: 0.9053 - cls_acc: 0.9956 - val_loss: 2.5717 - val_dice: 0.8682 - val_fg_iou: 0.8006 - val_cls_acc: 0.9822 - lr: 2.1050e-05 - 381s/epoch - 250ms/step
+Epoch 148/185
+1521/1521 - 384s - loss: 1.0702 - dice: 0.9482 - fg_iou: 0.9064 - cls_acc: 0.9967 - val_loss: 2.7178 - val_dice: 0.8574 - val_fg_iou: 0.7920 - val_cls_acc: 0.9795 - lr: 2.0173e-05 - 384s/epoch - 253ms/step
+Epoch 149/185
+1521/1521 - 384s - loss: 1.0416 - dice: 0.9486 - fg_iou: 0.9068 - cls_acc: 0.9985 - val_loss: 2.9103 - val_dice: 0.8586 - val_fg_iou: 0.7924 - val_cls_acc: 0.9822 - lr: 1.9303e-05 - 384s/epoch - 252ms/step
+Epoch 150/185
+1521/1521 - 381s - loss: 1.0628 - dice: 0.9477 - fg_iou: 0.9061 - cls_acc: 0.9977 - val_loss: 2.5723 - val_dice: 0.8588 - val_fg_iou: 0.7925 - val_cls_acc: 0.9822 - lr: 1.8442e-05 - 381s/epoch - 251ms/step
+Epoch 151/185
+1521/1521 - 371s - loss: 1.0891 - dice: 0.9477 - fg_iou: 0.9055 - cls_acc: 0.9965 - val_loss: 3.0019 - val_dice: 0.8601 - val_fg_iou: 0.7927 - val_cls_acc: 0.9795 - lr: 1.7589e-05 - 371s/epoch - 244ms/step
+Epoch 152/185
+1521/1521 - 371s - loss: 1.0995 - dice: 0.9467 - fg_iou: 0.9044 - cls_acc: 0.9952 - val_loss: 2.6460 - val_dice: 0.8613 - val_fg_iou: 0.7949 - val_cls_acc: 0.9795 - lr: 1.6748e-05 - 371s/epoch - 244ms/step
+Epoch 153/185
+1521/1521 - 365s - loss: 1.1052 - dice: 0.9470 - fg_iou: 0.9046 - cls_acc: 0.9951 - val_loss: 3.5347 - val_dice: 0.8564 - val_fg_iou: 0.7894 - val_cls_acc: 0.9712 - lr: 1.5918e-05 - 365s/epoch - 240ms/step
+Epoch 154/185
+Best val_dice: 0.869896
+1521/1521 - 368s - loss: 1.0401 - dice: 0.9476 - fg_iou: 0.9055 - cls_acc: 0.9982 - val_loss: 2.9883 - val_dice: 0.8699 - val_fg_iou: 0.8028 - val_cls_acc: 0.9712 - lr: 1.5101e-05 - 368s/epoch - 242ms/step
+Epoch 155/185
+1521/1521 - 374s - loss: 1.0761 - dice: 0.9479 - fg_iou: 0.9058 - cls_acc: 0.9962 - val_loss: 3.5579 - val_dice: 0.8600 - val_fg_iou: 0.7935 - val_cls_acc: 0.9753 - lr: 1.4298e-05 - 374s/epoch - 246ms/step
+Epoch 156/185
+1521/1521 - 374s - loss: 1.0544 - dice: 0.9474 - fg_iou: 0.9053 - cls_acc: 0.9974 - val_loss: 2.9491 - val_dice: 0.8597 - val_fg_iou: 0.7932 - val_cls_acc: 0.9726 - lr: 1.3509e-05 - 374s/epoch - 246ms/step
+Epoch 157/185
+1521/1521 - 378s - loss: 1.0549 - dice: 0.9482 - fg_iou: 0.9062 - cls_acc: 0.9970 - val_loss: 2.9527 - val_dice: 0.8590 - val_fg_iou: 0.7925 - val_cls_acc: 0.9726 - lr: 1.2737e-05 - 378s/epoch - 248ms/step
+Epoch 158/185
+1521/1521 - 372s - loss: 1.0692 - dice: 0.9482 - fg_iou: 0.9064 - cls_acc: 0.9962 - val_loss: 2.8166 - val_dice: 0.8584 - val_fg_iou: 0.7912 - val_cls_acc: 0.9753 - lr: 1.1982e-05 - 372s/epoch - 245ms/step
+Epoch 159/185
+1521/1521 - 374s - loss: 1.0619 - dice: 0.9479 - fg_iou: 0.9062 - cls_acc: 0.9974 - val_loss: 3.3749 - val_dice: 0.8630 - val_fg_iou: 0.7963 - val_cls_acc: 0.9616 - lr: 1.1244e-05 - 374s/epoch - 246ms/step
+Epoch 160/185
+1521/1521 - 383s - loss: 1.0668 - dice: 0.9479 - fg_iou: 0.9061 - cls_acc: 0.9965 - val_loss: 3.2532 - val_dice: 0.8605 - val_fg_iou: 0.7931 - val_cls_acc: 0.9712 - lr: 1.0526e-05 - 383s/epoch - 252ms/step
+Epoch 161/185
+1521/1521 - 380s - loss: 1.0369 - dice: 0.9473 - fg_iou: 0.9052 - cls_acc: 0.9988 - val_loss: 2.8617 - val_dice: 0.8638 - val_fg_iou: 0.7970 - val_cls_acc: 0.9712 - lr: 9.8280e-06 - 380s/epoch - 250ms/step
+Epoch 162/185
+1521/1521 - 378s - loss: 1.0653 - dice: 0.9480 - fg_iou: 0.9065 - cls_acc: 0.9969 - val_loss: 2.7030 - val_dice: 0.8606 - val_fg_iou: 0.7934 - val_cls_acc: 0.9795 - lr: 9.1507e-06 - 378s/epoch - 248ms/step
+Epoch 163/185
+1521/1521 - 381s - loss: 1.0476 - dice: 0.9482 - fg_iou: 0.9065 - cls_acc: 0.9977 - val_loss: 2.9811 - val_dice: 0.8606 - val_fg_iou: 0.7934 - val_cls_acc: 0.9699 - lr: 8.4952e-06 - 381s/epoch - 251ms/step
+Epoch 164/185
+1521/1521 - 381s - loss: 1.0360 - dice: 0.9493 - fg_iou: 0.9079 - cls_acc: 0.9982 - val_loss: 2.9518 - val_dice: 0.8607 - val_fg_iou: 0.7944 - val_cls_acc: 0.9699 - lr: 7.8624e-06 - 381s/epoch - 251ms/step
+Epoch 165/185
+1521/1521 - 382s - loss: 1.0678 - dice: 0.9480 - fg_iou: 0.9064 - cls_acc: 0.9965 - val_loss: 3.4516 - val_dice: 0.8611 - val_fg_iou: 0.7953 - val_cls_acc: 0.9699 - lr: 7.2531e-06 - 382s/epoch - 251ms/step
+Epoch 166/185
+1521/1521 - 388s - loss: 1.0383 - dice: 0.9488 - fg_iou: 0.9073 - cls_acc: 0.9982 - val_loss: 3.7594 - val_dice: 0.8592 - val_fg_iou: 0.7929 - val_cls_acc: 0.9603 - lr: 6.6681e-06 - 388s/epoch - 255ms/step
+Epoch 167/185
+1521/1521 - 386s - loss: 1.0810 - dice: 0.9482 - fg_iou: 0.9064 - cls_acc: 0.9954 - val_loss: 3.4186 - val_dice: 0.8612 - val_fg_iou: 0.7944 - val_cls_acc: 0.9644 - lr: 6.1083e-06 - 386s/epoch - 254ms/step
+Epoch 168/185
+1521/1521 - 389s - loss: 1.0547 - dice: 0.9488 - fg_iou: 0.9073 - cls_acc: 0.9972 - val_loss: 3.8365 - val_dice: 0.8590 - val_fg_iou: 0.7927 - val_cls_acc: 0.9616 - lr: 5.5744e-06 - 389s/epoch - 255ms/step
+Epoch 169/185
+1521/1521 - 382s - loss: 1.0710 - dice: 0.9485 - fg_iou: 0.9069 - cls_acc: 0.9964 - val_loss: 3.0759 - val_dice: 0.8617 - val_fg_iou: 0.7952 - val_cls_acc: 0.9726 - lr: 5.0671e-06 - 382s/epoch - 251ms/step
+Epoch 170/185
+1521/1521 - 385s - loss: 1.0533 - dice: 0.9489 - fg_iou: 0.9075 - cls_acc: 0.9975 - val_loss: 3.3856 - val_dice: 0.8614 - val_fg_iou: 0.7946 - val_cls_acc: 0.9712 - lr: 4.5870e-06 - 385s/epoch - 253ms/step
+Epoch 171/185
+1521/1521 - 386s - loss: 1.0719 - dice: 0.9484 - fg_iou: 0.9069 - cls_acc: 0.9962 - val_loss: 3.0833 - val_dice: 0.8590 - val_fg_iou: 0.7930 - val_cls_acc: 0.9767 - lr: 4.1348e-06 - 386s/epoch - 254ms/step
+Epoch 172/185
+1521/1521 - 384s - loss: 1.0651 - dice: 0.9488 - fg_iou: 0.9074 - cls_acc: 0.9967 - val_loss: 3.9560 - val_dice: 0.8589 - val_fg_iou: 0.7926 - val_cls_acc: 0.9630 - lr: 3.7111e-06 - 384s/epoch - 252ms/step
+Epoch 173/185
+1521/1521 - 383s - loss: 1.0825 - dice: 0.9483 - fg_iou: 0.9069 - cls_acc: 0.9957 - val_loss: 3.6829 - val_dice: 0.8588 - val_fg_iou: 0.7925 - val_cls_acc: 0.9685 - lr: 3.3165e-06 - 383s/epoch - 252ms/step
+Epoch 174/185
+1521/1521 - 391s - loss: 1.0814 - dice: 0.9489 - fg_iou: 0.9074 - cls_acc: 0.9962 - val_loss: 3.6989 - val_dice: 0.8592 - val_fg_iou: 0.7928 - val_cls_acc: 0.9603 - lr: 2.9515e-06 - 391s/epoch - 257ms/step
+Epoch 175/185
+1521/1521 - 383s - loss: 1.0617 - dice: 0.9488 - fg_iou: 0.9075 - cls_acc: 0.9970 - val_loss: 3.1191 - val_dice: 0.8605 - val_fg_iou: 0.7941 - val_cls_acc: 0.9753 - lr: 2.6166e-06 - 383s/epoch - 252ms/step
+Epoch 176/185
+1521/1521 - 381s - loss: 1.0707 - dice: 0.9482 - fg_iou: 0.9067 - cls_acc: 0.9965 - val_loss: 3.0461 - val_dice: 0.8588 - val_fg_iou: 0.7926 - val_cls_acc: 0.9795 - lr: 2.3122e-06 - 381s/epoch - 251ms/step
+Epoch 177/185
+1521/1521 - 396s - loss: 1.0443 - dice: 0.9491 - fg_iou: 0.9078 - cls_acc: 0.9977 - val_loss: 4.4385 - val_dice: 0.8590 - val_fg_iou: 0.7928 - val_cls_acc: 0.9575 - lr: 2.0388e-06 - 396s/epoch - 260ms/step
+Epoch 178/185
+1521/1521 - 392s - loss: 1.0611 - dice: 0.9493 - fg_iou: 0.9081 - cls_acc: 0.9974 - val_loss: 3.5454 - val_dice: 0.8615 - val_fg_iou: 0.7948 - val_cls_acc: 0.9699 - lr: 1.7966e-06 - 392s/epoch - 258ms/step
+Epoch 179/185
+1521/1521 - 382s - loss: 1.0337 - dice: 0.9488 - fg_iou: 0.9073 - cls_acc: 0.9982 - val_loss: 3.2061 - val_dice: 0.8610 - val_fg_iou: 0.7944 - val_cls_acc: 0.9740 - lr: 1.5861e-06 - 382s/epoch - 251ms/step
+Epoch 180/185
+1521/1521 - 382s - loss: 1.0457 - dice: 0.9489 - fg_iou: 0.9077 - cls_acc: 0.9980 - val_loss: 2.9043 - val_dice: 0.8625 - val_fg_iou: 0.7956 - val_cls_acc: 0.9726 - lr: 1.4075e-06 - 382s/epoch - 251ms/step
+Epoch 181/185
+1521/1521 - 385s - loss: 1.0678 - dice: 0.9483 - fg_iou: 0.9069 - cls_acc: 0.9969 - val_loss: 3.5504 - val_dice: 0.8623 - val_fg_iou: 0.7954 - val_cls_acc: 0.9685 - lr: 1.2611e-06 - 385s/epoch - 253ms/step
+Epoch 182/185
+1521/1521 - 381s - loss: 1.0297 - dice: 0.9493 - fg_iou: 0.9081 - cls_acc: 0.9980 - val_loss: 3.0964 - val_dice: 0.8615 - val_fg_iou: 0.7945 - val_cls_acc: 0.9753 - lr: 1.1470e-06 - 381s/epoch - 251ms/step
+Epoch 183/185
+1521/1521 - 386s - loss: 1.0623 - dice: 0.9495 - fg_iou: 0.9082 - cls_acc: 0.9964 - val_loss: 3.0502 - val_dice: 0.8622 - val_fg_iou: 0.7950 - val_cls_acc: 0.9712 - lr: 1.0654e-06 - 386s/epoch - 254ms/step
+Epoch 184/185
+1521/1521 - 385s - loss: 1.0560 - dice: 0.9496 - fg_iou: 0.9085 - cls_acc: 0.9964 - val_loss: 3.9009 - val_dice: 0.8607 - val_fg_iou: 0.7938 - val_cls_acc: 0.9644 - lr: 1.0163e-06 - 385s/epoch - 253ms/step
+Epoch 185/185
+1521/1521 - 387s - loss: 1.0398 - dice: 0.9489 - fg_iou: 0.9077 - cls_acc: 0.9980 - val_loss: 3.4042 - val_dice: 0.8588 - val_fg_iou: 0.7926 - val_cls_acc: 0.9767 - lr: 1.0000e-06 - 387s/epoch - 254ms/step
+Completed: /data/yahyaisaac/mml/revision/output/dual_seed42_no_progressive_bs4-4-4
