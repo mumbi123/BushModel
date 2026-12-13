@@ -1,0 +1,48 @@
+{
+  "brisc_train": {
+    "images": 4132,
+    "unique_groups": 4131,
+    "class_distribution": {
+      "Pituitary": 1224,
+      "Meningioma": 1034,
+      "Glioma": 975,
+      "No Tumor": 899
+    }
+  },
+  "brisc_validation": {
+    "images": 730,
+    "unique_groups": 730,
+    "class_distribution": {
+      "Pituitary": 216,
+      "Meningioma": 183,
+      "Glioma": 172,
+      "No Tumor": 159
+    }
+  },
+  "brisc_test": {
+    "images": 992,
+    "unique_groups": 984,
+    "class_distribution": {
+      "Pituitary": 300,
+      "Meningioma": 300,
+      "Glioma": 253,
+      "No Tumor": 139
+    }
+  },
+  "kaggle_external_candidates": {
+    "images": 1367,
+    "unique_groups": 1367,
+    "class_distribution": {
+      "No Tumor": 1351,
+      "Glioma": 11,
+      "Meningioma": 5
+    }
+  },
+  "excluded_label_conflict_groups": 0,
+  "excluded_brisc_train_overlap_rows": 106,
+  "suspect_pairs_grouped": 68,
+  "detected_group_overlap": 0,
+  "patient_independence_verified": false,
+  "oversampling_applied": false,
+  "seed": 42
+}

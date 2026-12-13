@@ -1,0 +1,14 @@
+path,group_id,label,pred_class,p0,p1,p2,p3,actual,predicted
+/data/yahyaisaac/mml/classification_task/test/no_tumor/brisc2025_test_00562_no_ax_t1.jpg,07cc83e93b41f0c0350640ca57b25bd94270a5b3039f84aa014bc2665a686ee9,3,1.0,0.04253838,0.92336065,0.013786429,0.020314597,no_tumor,meningioma
+/data/yahyaisaac/mml/classification_task/test/no_tumor/brisc2025_test_00563_no_ax_t1.jpg,cc0fb37725137432a70912ca2c3148f2a81166f32d2f43071d50530535237190,3,1.0,0.022863274,0.94543445,0.00806035,0.023641968,no_tumor,meningioma
+/data/yahyaisaac/mml/segmentation_task/test/images/brisc2025_test_00229_gl_sa_t1.jpg,d4eb84f149447dbb8ec0c13c0011e4398fb5e6d0d6df924675a6c8e07e41b41d,0,1.0,0.02142392,0.95793235,0.008693459,0.011950265,glioma,meningioma
+/data/yahyaisaac/mml/segmentation_task/test/images/brisc2025_test_00276_me_ax_t1.jpg,9893ab5cb6cb957d4ef4241f944dd4e3a80d54c8bf34ede3ebec7b5cee290b9f,1,3.0,0.009817518,0.006247057,0.0060684434,0.97786707,meningioma,no_tumor
+/data/yahyaisaac/mml/segmentation_task/test/images/brisc2025_test_00281_me_ax_t1.jpg,c026221cd7af1484e125bdc69b755309bc463b14525327d131c619d8bc526610,1,3.0,0.0580147,0.013336744,0.0036622714,0.92498624,meningioma,no_tumor
+/data/yahyaisaac/mml/segmentation_task/test/images/brisc2025_test_00302_me_ax_t1.jpg,9893ab5cb6cb957d4ef4241f944dd4e3a80d54c8bf34ede3ebec7b5cee290b9f,1,3.0,0.012731032,0.0030274303,0.0067446725,0.9774968,meningioma,no_tumor
+/data/yahyaisaac/mml/segmentation_task/test/images/brisc2025_test_00365_me_ax_t1.jpg,0943456680d2dcd3b9180224eb6725ba37ce20a76540a1ca8d17f743354d76a0,1,2.0,0.018978942,0.012857537,0.9603237,0.007839829,meningioma,pituitary
+/data/yahyaisaac/mml/segmentation_task/test/images/brisc2025_test_00393_me_co_t1.jpg,ec035a59420d6bf84a28e4d95c97ce6e62bbbdb899d4fcaf8bdedfb743087e72,1,3.0,0.070409864,0.37232584,0.009725438,0.5475388,meningioma,no_tumor
+/data/yahyaisaac/mml/segmentation_task/test/images/brisc2025_test_00394_me_co_t1.jpg,8e1b6e61774627b068d8af5a165530b97d2d696e0e23bfaa4d67cb4ddd027df3,1,2.0,0.11115655,0.11612129,0.7623576,0.010364517,meningioma,pituitary
+/data/yahyaisaac/mml/segmentation_task/test/images/brisc2025_test_00399_me_co_t1.jpg,6781ac5420974cacdbf6e5b1b25243eda822ca102b7716e1033fd13cd2aecb30,1,3.0,0.10825549,0.008197824,0.01069721,0.87284946,meningioma,no_tumor
+/data/yahyaisaac/mml/segmentation_task/test/images/brisc2025_test_00412_me_co_t1.jpg,e08b19477201d3e877d73f76cb551eb8a8a302223ab74f666e8b731a540dc85e,1,3.0,0.036518138,0.005522211,0.0076263607,0.9503333,meningioma,no_tumor
+/data/yahyaisaac/mml/segmentation_task/test/images/brisc2025_test_00415_me_co_t1.jpg,6574d120f04496443849a03731e1873ff1b4b8d4cf554f7990828c1cf93d3947,1,3.0,0.066787764,0.35638943,0.20563017,0.3711927,meningioma,no_tumor
+/data/yahyaisaac/mml/segmentation_task/test/images/brisc2025_test_00826_pi_co_t1.jpg,e71ea6dfc2ae00d0d0a9bca5ef7ba1050906d119c1064de50c3bc592e4eb2154,2,1.0,0.036031347,0.92536557,0.026070515,0.0125325825,pituitary,meningioma

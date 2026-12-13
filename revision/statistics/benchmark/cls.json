@@ -1,0 +1,26 @@
+{
+  "model": "cls",
+  "run": "cls_seed42",
+  "gpu": "NVIDIA GeForce RTX 4090 D",
+  "tensorflow": "2.16.2",
+  "input_shape": [
+    1,
+    512,
+    512,
+    1
+  ],
+  "precision": "FP32; TF32 disabled",
+  "warmup_iterations": 20,
+  "measured_iterations": 100,
+  "deployment_parameters": 19427555,
+  "deployment_trainable_parameters": 19299020,
+  "flops": 15915420667,
+  "flops_error": null,
+  "mean_latency_ms": 16.346171740442514,
+  "median_latency_ms": 15.781898982822895,
+  "p95_latency_ms": 21.47510126233101,
+  "throughput_images_sec": 61.1764036178497,
+  "baseline_tf_memory_mib": 276.809326171875,
+  "peak_tf_memory_mib": 380.0888671875,
+  "checkpoint_size_mib": 75.25496673583984
+}

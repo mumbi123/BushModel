@@ -1,0 +1,26 @@
+{
+  "model": "no_cbam",
+  "run": "no_cbam_dual_seed42_bs4-4-4",
+  "gpu": "NVIDIA GeForce RTX 4090 D",
+  "tensorflow": "2.16.2",
+  "input_shape": [
+    1,
+    512,
+    512,
+    1
+  ],
+  "precision": "FP32; TF32 disabled",
+  "warmup_iterations": 20,
+  "measured_iterations": 100,
+  "deployment_parameters": 68185063,
+  "deployment_trainable_parameters": 50374545,
+  "flops": 73356864874,
+  "flops_error": null,
+  "mean_latency_ms": 38.329690247774124,
+  "median_latency_ms": 36.50880046188831,
+  "p95_latency_ms": 46.90926941111684,
+  "throughput_images_sec": 26.08943598384732,
+  "baseline_tf_memory_mib": 317.5869140625,
+  "peak_tf_memory_mib": 530.29931640625,
+  "checkpoint_size_mib": 262.5689163208008
+}
